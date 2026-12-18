@@ -1,0 +1,278 @@
+// ============================================================================
+// FMCG Route-to-Market, Trade Marketing & RGM - DAX Measure Library
+// Model: Fact_Sales, Fact_Targets, Dim_Date, Dim_SKUs, Dim_Outlets, Dim_Promotions
+// Tip: Create a dedicated "_Measures" table (Enter Data -> blank table) and
+// organize measures into Display Folders matching the sections below.
+// ============================================================================
+
+
+// ----------------------------------------------------------------------------
+// 01. CORE VOLUME & P&L
+// ----------------------------------------------------------------------------
+
+Volume (UC) =
+SUM ( Fact_Sales[Unit_Cases] )
+
+Physical Cases =
+SUM ( Fact_Sales[Physical_Cases] )
+
+Gross Sales Value (GSV) =
+SUM ( Fact_Sales[GSV_EGP] )
+
+On-Invoice Discounts =
+SUM ( Fact_Sales[Discount_EGP] )
+
+Net Sales Revenue (NSR) =
+SUM ( Fact_Sales[NSR_EGP] )
+
+COGS (EGP) =
+SUM ( Fact_Sales[COGS_EGP] )
+
+Gross Margin (EGP) =
+SUM ( Fact_Sales[Gross_Margin_EGP] )
+
+Gross Margin % =
+DIVIDE ( [Gross Margin (EGP)], [Net Sales Revenue (NSR)], 0 )
+
+Discount Rate % =
+DIVIDE ( [On-Invoice Discounts], [Gross Sales Value (GSV)], 0 )
+
+Returns Volume (UC) =
+CALCULATE (
+    ABS ( [Volume (UC)] ),
+    Fact_Sales[Line_Type] = "Return"
+)
+
+Returns Rate % =
+DIVIDE (
+    [Returns Volume (UC)],
+    CALCULATE ( [Volume (UC)], Fact_Sales[Line_Type] = "Sale" ),
+    0
+)
+
+
+// ----------------------------------------------------------------------------
+// 02. RGM: PRICE, PACK & MIX ECONOMICS
+// ----------------------------------------------------------------------------
+
+NSR per Unit Case =
+DIVIDE ( [Net Sales Revenue (NSR)], [Volume (UC)], 0 )
+
+GSV per Unit Case =
+DIVIDE ( [Gross Sales Value (GSV)], [Volume (UC)], 0 )
+
+Discount per Unit Case =
+DIVIDE ( [On-Invoice Discounts], [Volume (UC)], 0 )
+
+Gross Margin per Unit Case =
+DIVIDE ( [Gross Margin (EGP)], [Volume (UC)], 0 )
+
+Single-Serve UC =
+CALCULATE ( [Volume (UC)], Dim_SKUs[Pack_Group] = "Single-Serve" )
+
+Single-Serve UC Share % =
+DIVIDE ( [Single-Serve UC], [Volume (UC)], 0 )
+
+Zero Sugar NSR =
+CALCULATE ( [Net Sales Revenue (NSR)], Dim_SKUs[Category] = "Sparkling Zero" )
+
+Zero Sugar NSR Share % =
+DIVIDE ( [Zero Sugar NSR], [Net Sales Revenue (NSR)], 0 )
+
+
+// --- Price-Volume-Mix (PVM) Decomposition of YoY NSR Variance ---
+// Exact algebraic decomposition at SKU grain: Price + Volume + Mix = NSR YoY
+
+NSR PY =
+CALCULATE ( [Net Sales Revenue (NSR)], SAMEPERIODLASTYEAR ( Dim_Date[Date] ) )
+
+Volume (UC) PY =
+CALCULATE ( [Volume (UC)], SAMEPERIODLASTYEAR ( Dim_Date[Date] ) )
+
+NSR per Unit Case PY =
+DIVIDE ( [NSR PY], [Volume (UC) PY], 0 )
+
+PVM - Volume Effect (EGP) =
+VAR BlendedRatePY =
+    CALCULATE (
+        [NSR per Unit Case PY],
+        REMOVEFILTERS ( Dim_SKUs )
+    )
+RETURN
+    ( [Volume (UC)] - [Volume (UC) PY] ) * BlendedRatePY
+
+PVM - Price Effect (EGP) =
+SUMX (
+    VALUES ( Dim_SKUs[SKU_ID] ),
+    VAR UC_CY   = [Volume (UC)]
+    VAR Rate_CY = [NSR per Unit Case]
+    VAR Rate_PY = [NSR per Unit Case PY]
+    RETURN
+        IF (
+            NOT ISBLANK ( UC_CY ) && NOT ISBLANK ( Rate_PY ) && Rate_PY > 0,
+            UC_CY * ( Rate_CY - Rate_PY ),
+            0
+        )
+)
+
+PVM - Mix Effect (EGP) =
+VAR BlendedRatePY =
+    CALCULATE (
+        [NSR per Unit Case PY],
+        REMOVEFILTERS ( Dim_SKUs )
+    )
+RETURN
+    SUMX (
+        VALUES ( Dim_SKUs[SKU_ID] ),
+        VAR UC_CY   = [Volume (UC)]
+        VAR Rate_PY = [NSR per Unit Case PY]
+        RETURN
+            IF (
+                NOT ISBLANK ( UC_CY ) && NOT ISBLANK ( Rate_PY ) && Rate_PY > 0,
+                UC_CY * ( Rate_PY - BlendedRatePY ),
+                0
+            )
+    )
+
+
+// ----------------------------------------------------------------------------
+// 03. TIME INTELLIGENCE & TARGET EXECUTION
+// ----------------------------------------------------------------------------
+
+NSR YoY (EGP) =
+[Net Sales Revenue (NSR)] - [NSR PY]
+
+NSR YoY % =
+DIVIDE ( [NSR YoY (EGP)], [NSR PY], BLANK () )
+
+Volume YoY % =
+DIVIDE ( [Volume (UC)] - [Volume (UC) PY], [Volume (UC) PY], BLANK () )
+
+NSR per UC YoY % =
+DIVIDE ( [NSR per Unit Case] - [NSR per Unit Case PY], [NSR per Unit Case PY], BLANK () )
+
+Gross Margin % PY =
+CALCULATE ( [Gross Margin %], SAMEPERIODLASTYEAR ( Dim_Date[Date] ) )
+
+Gross Margin YoY (bps) =
+( [Gross Margin %] - [Gross Margin % PY] ) * 10000
+
+NSR YTD =
+TOTALYTD ( [Net Sales Revenue (NSR)], Dim_Date[Date] )
+
+Target NSR (EGP) =
+// Uses TREATAS so Region & Channel slicers on Dim_Outlets filter Fact_Targets cleanly
+CALCULATE (
+    SUM ( Fact_Targets[Target_NSR_EGP] ),
+    TREATAS ( VALUES ( Dim_Outlets[Region] ), Fact_Targets[Region] ),
+    TREATAS ( VALUES ( Dim_Outlets[Channel] ), Fact_Targets[Channel] )
+)
+
+Target Achievement % =
+DIVIDE ( [Net Sales Revenue (NSR)], [Target NSR (EGP)], BLANK () )
+
+Target Variance (EGP) =
+[Net Sales Revenue (NSR)] - [Target NSR (EGP)]
+
+
+// ----------------------------------------------------------------------------
+// 04. TRADE MARKETING & PROMO EFFECTIVENESS
+// ----------------------------------------------------------------------------
+
+Promo NSR (EGP) =
+CALCULATE (
+    [Net Sales Revenue (NSR)],
+    NOT ISBLANK ( Fact_Sales[Promo_ID] )
+)
+
+Promo Volume (UC) =
+CALCULATE (
+    [Volume (UC)],
+    NOT ISBLANK ( Fact_Sales[Promo_ID] )
+)
+
+Promo Share of NSR % =
+DIVIDE ( [Promo NSR (EGP)], [Net Sales Revenue (NSR)], 0 )
+
+Promo Gross Margin (EGP) =
+CALCULATE (
+    [Gross Margin (EGP)],
+    NOT ISBLANK ( Fact_Sales[Promo_ID] )
+)
+
+Promo Gross Margin % =
+DIVIDE ( [Promo Gross Margin (EGP)], [Promo NSR (EGP)], 0 )
+
+Promo Spend (EGP) =
+SUM ( Dim_Promotions[Promo_Spend_EGP] )
+
+Promo GM to Spend Ratio =
+DIVIDE ( [Promo Gross Margin (EGP)], [Promo Spend (EGP)], BLANK () )
+
+Promo ROI Status =
+VAR Ratio = [Promo GM to Spend Ratio]
+RETURN
+    SWITCH (
+        TRUE (),
+        ISBLANK ( Ratio ), BLANK (),
+        Ratio >= 1.5, "Strong ROI",
+        Ratio >= 1.0, "Break-Even / Watch",
+        "Margin Leakage"
+    )
+
+
+// ----------------------------------------------------------------------------
+// 05. ROUTE-TO-MARKET (RTM) & OUTLET ABC SEGMENTATION
+// ----------------------------------------------------------------------------
+
+Active Outlets =
+DISTINCTCOUNT ( Fact_Sales[Outlet_ID] )
+
+Total Invoices =
+DISTINCTCOUNT ( Fact_Sales[Invoice_ID] )
+
+Drop Size (UC per Invoice) =
+DIVIDE ( [Volume (UC)], [Total Invoices], 0 )
+
+NSR per Active Outlet =
+DIVIDE ( [Net Sales Revenue (NSR)], [Active Outlets], 0 )
+
+Cooler Equipped Outlets =
+CALCULATE (
+    [Active Outlets],
+    Dim_Outlets[Has_Company_Cooler] = TRUE ()
+)
+
+Cooler Penetration % =
+DIVIDE ( [Cooler Equipped Outlets], [Active Outlets], 0 )
+
+// Dynamic Pareto ABC Classification for Outlet-level Tables
+Outlet Cumulative NSR % =
+VAR CurrentOutletNSR = [Net Sales Revenue (NSR)]
+VAR TotalAllOutletsNSR =
+    CALCULATE ( [Net Sales Revenue (NSR)], ALLSELECTED ( Dim_Outlets ) )
+VAR CumulativeNSR =
+    SUMX (
+        FILTER (
+            ALLSELECTED ( Dim_Outlets[Outlet_ID] ),
+            [Net Sales Revenue (NSR)] >= CurrentOutletNSR
+        ),
+        [Net Sales Revenue (NSR)]
+    )
+RETURN
+    IF (
+        ISINSCOPE ( Dim_Outlets[Outlet_ID] ) && NOT ISBLANK ( CurrentOutletNSR ),
+        DIVIDE ( CumulativeNSR, TotalAllOutletsNSR, 0 ),
+        BLANK ()
+    )
+
+Dynamic ABC Tier =
+VAR CumPct = [Outlet Cumulative NSR %]
+RETURN
+    SWITCH (
+        TRUE (),
+        ISBLANK ( CumPct ), BLANK (),
+        CumPct <= 0.70, "Tier A (Top 70%)",
+        CumPct <= 0.90, "Tier B (Next 20%)",
+        "Tier C (Tail 10%)"
+    )
