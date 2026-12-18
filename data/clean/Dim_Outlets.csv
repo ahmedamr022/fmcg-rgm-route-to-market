@@ -1,0 +1,401 @@
+Outlet_ID,Outlet_Name,Channel,Region,City,Assigned_Tier,Has_Company_Cooler,Sales_Rep_ID,Onboarded_Date
+OUT-1001,El-Amal Asyut 1,Traditional Trade,Upper Egypt,Asyut,Tier A,True,REP-U01,2023-07-31
+OUT-1002,Al-Ahram Dokki 2,Traditional Trade,Greater Cairo,Dokki,Tier B,True,REP-C02,2023-08-25
+OUT-1003,El-Nour 6th of October 3,Traditional Trade,Greater Cairo,6th of October,Tier C,True,REP-C03,2023-04-22
+OUT-1004,Corner Store Montaza 4,Traditional Trade,Alexandria,Montaza,Tier C,True,REP-A01,2022-04-13
+OUT-1005,El-Nour Montaza 5,Traditional Trade,Alexandria,Montaza,Tier C,False,REP-A03,2022-02-21
+OUT-1006,El-Salam Mansoura 6,Traditional Trade,Delta,Mansoura,Tier A,False,REP-D01,2022-04-27
+OUT-1007,El-Fagr Agami 7,Traditional Trade,Alexandria,Agami,Tier C,True,REP-A02,2024-10-29
+OUT-1008,El-Nour Montaza 8,Traditional Trade,Alexandria,Montaza,Tier C,False,REP-A01,2023-04-09
+OUT-1009,El-Nour Agami 9,Traditional Trade,Alexandria,Agami,Tier B,True,REP-A01,2023-04-17
+OUT-1010,Kiosk Montaza 10,Traditional Trade,Alexandria,Montaza,Tier A,True,REP-A01,2022-01-20
+OUT-1011,Tiba Borg El Arab 11,Traditional Trade,Alexandria,Borg El Arab,Tier B,False,REP-A03,2023-03-27
+OUT-1012,Al-Ahram Agami 12,Traditional Trade,Alexandria,Agami,Tier B,False,REP-A01,2023-06-30
+OUT-1013,Kiosk Heliopolis 13,Traditional Trade,Greater Cairo,Heliopolis,Tier B,False,REP-C05,2024-07-04
+OUT-1014,Corner Store Zagazig 14,Traditional Trade,Delta,Zagazig,Tier A,True,REP-D02,2024-02-26
+OUT-1015,Al-Ahram Montaza 15,Traditional Trade,Alexandria,Montaza,Tier A,True,REP-A02,2024-03-22
+OUT-1016,El-Fagr Sidi Gaber 16,Traditional Trade,Alexandria,Sidi Gaber,Tier C,True,REP-A03,2022-10-19
+OUT-1017,El-Nour Ismailia 17,Traditional Trade,Canal,Ismailia,Tier C,True,REP-N02,2024-01-21
+OUT-1018,Kiosk Dokki 18,Traditional Trade,Greater Cairo,Dokki,Tier B,True,REP-C05,2023-12-16
+OUT-1019,El-Salam Minya 19,Traditional Trade,Upper Egypt,Minya,Tier C,True,REP-U02,2022-05-29
+OUT-1020,El-Salam Shubra 20,Traditional Trade,Greater Cairo,Shubra,Tier B,True,REP-C01,2022-01-11
+OUT-1021,Super Heliopolis 21,Traditional Trade,Greater Cairo,Heliopolis,Tier C,False,REP-C03,2022-05-25
+OUT-1022,Mini Market Montaza 22,Traditional Trade,Alexandria,Montaza,Tier C,True,REP-A01,2024-07-29
+OUT-1023,El-Fagr Damietta 23,Traditional Trade,Delta,Damietta,Tier C,True,REP-D02,2024-02-10
+OUT-1024,Corner Store Borg El Arab 24,Traditional Trade,Alexandria,Borg El Arab,Tier A,False,REP-A01,2022-12-14
+OUT-1025,El-Salam 6th of October 25,Traditional Trade,Greater Cairo,6th of October,Tier C,False,REP-C05,2025-06-18
+OUT-1026,Corner Store Nasr City 26,Traditional Trade,Greater Cairo,Nasr City,Tier C,False,REP-C05,2022-08-29
+OUT-1027,Kiosk Shubra 27,Traditional Trade,Greater Cairo,Shubra,Tier B,True,REP-C02,2023-01-02
+OUT-1028,Super Shubra 28,Traditional Trade,Greater Cairo,Shubra,Tier B,True,REP-C03,2025-02-26
+OUT-1029,Corner Store Heliopolis 29,Traditional Trade,Greater Cairo,Heliopolis,Tier B,True,REP-C02,2023-07-05
+OUT-1030,El-Amal Zagazig 30,Traditional Trade,Delta,Zagazig,Tier A,True,REP-D01,2022-07-16
+OUT-1031,El-Fagr Minya 31,Traditional Trade,Upper Egypt,Minya,Tier A,False,REP-U01,2026-02-27
+OUT-1032,El-Salam Asyut 32,Traditional Trade,Upper Egypt,Asyut,Tier A,True,REP-U02,2024-02-17
+OUT-1033,Kiosk Tanta 33,Traditional Trade,Delta,Tanta,Tier C,True,REP-D03,2023-01-12
+OUT-1034,Tiba Zagazig 34,Traditional Trade,Delta,Zagazig,Tier A,True,REP-D02,2024-08-16
+OUT-1035,El-Nour Shubra 35,Traditional Trade,Greater Cairo,Shubra,Tier B,True,REP-C05,2025-12-18
+OUT-1036,Al-Ahram Dokki 36,Traditional Trade,Greater Cairo,Dokki,Tier C,False,REP-C01,2023-11-26
+OUT-1037,El-Fagr New Cairo 37,Traditional Trade,Greater Cairo,New Cairo,Tier C,True,REP-C04,2024-06-28
+OUT-1038,Mini Market Zagazig 38,Traditional Trade,Delta,Zagazig,Tier C,True,REP-D01,2024-04-02
+OUT-1039,Corner Store 6th of October 39,Traditional Trade,Greater Cairo,6th of October,Tier B,True,REP-C04,2024-01-05
+OUT-1040,El-Amal Zagazig 40,Traditional Trade,Delta,Zagazig,Tier A,False,REP-D02,2022-11-12
+OUT-1041,El-Nour Smouha 41,Traditional Trade,Alexandria,Smouha,Tier B,False,REP-A01,2022-08-09
+OUT-1042,Al-Ahram Maadi 42,Traditional Trade,Greater Cairo,Maadi,Tier C,True,REP-C03,2022-12-21
+OUT-1043,Kiosk Tanta 43,Traditional Trade,Delta,Tanta,Tier B,False,REP-D03,2024-07-26
+OUT-1044,Mini Market Maadi 44,Traditional Trade,Greater Cairo,Maadi,Tier B,True,REP-C04,2023-04-23
+OUT-1045,El-Fagr Mansoura 45,Traditional Trade,Delta,Mansoura,Tier C,False,REP-D01,2024-03-01
+OUT-1046,Super Suez 46,Traditional Trade,Canal,Suez,Tier C,True,REP-N02,2022-01-17
+OUT-1047,Corner Store Nasr City 47,Traditional Trade,Greater Cairo,Nasr City,Tier C,True,REP-C04,2024-10-14
+OUT-1048,Corner Store Dokki 48,Traditional Trade,Greater Cairo,Dokki,Tier C,True,REP-C01,2023-03-29
+OUT-1049,Corner Store Asyut 49,Traditional Trade,Upper Egypt,Asyut,Tier A,True,REP-U01,2024-09-13
+OUT-1050,Mini Market Sohag 50,Traditional Trade,Upper Egypt,Sohag,Tier A,True,REP-U02,2024-01-12
+OUT-1051,El-Fagr Montaza 51,Traditional Trade,Alexandria,Montaza,Tier B,True,REP-A01,2024-09-14
+OUT-1052,Corner Store Zagazig 52,Traditional Trade,Delta,Zagazig,Tier B,False,REP-D01,2024-01-31
+OUT-1053,Corner Store New Cairo 53,Traditional Trade,Greater Cairo,New Cairo,Tier C,False,REP-C05,2023-07-27
+OUT-1054,Corner Store Agami 54,Traditional Trade,Alexandria,Agami,Tier B,False,REP-A02,2022-03-22
+OUT-1055,El-Salam Shubra 55,Traditional Trade,Greater Cairo,Shubra,Tier A,False,REP-C05,2024-08-06
+OUT-1056,Kiosk Borg El Arab 56,Traditional Trade,Alexandria,Borg El Arab,Tier C,True,REP-A01,2023-12-05
+OUT-1057,Corner Store Damietta 57,Traditional Trade,Delta,Damietta,Tier A,True,REP-D03,2024-05-09
+OUT-1058,El-Amal Dokki 58,Traditional Trade,Greater Cairo,Dokki,Tier A,False,REP-C04,2024-03-16
+OUT-1059,El-Fagr Asyut 59,Traditional Trade,Upper Egypt,Asyut,Tier C,True,REP-U02,2024-05-06
+OUT-1060,Al-Ahram Port Said 60,Traditional Trade,Canal,Port Said,Tier A,True,REP-N02,2023-10-06
+OUT-1061,Super Smouha 61,Traditional Trade,Alexandria,Smouha,Tier C,True,REP-A03,2023-05-12
+OUT-1062,Al-Ahram Shubra 62,Traditional Trade,Greater Cairo,Shubra,Tier B,False,REP-C04,2022-10-27
+OUT-1063,Super Agami 63,Traditional Trade,Alexandria,Agami,Tier C,False,REP-A01,2024-09-22
+OUT-1064,El-Nour Agami 64,Traditional Trade,Alexandria,Agami,Tier B,False,REP-A01,2022-07-23
+OUT-1065,El-Salam Heliopolis 65,Traditional Trade,Greater Cairo,Heliopolis,Tier C,True,REP-C03,2023-05-25
+OUT-1066,El-Fagr Ismailia 66,Traditional Trade,Canal,Ismailia,Tier B,False,REP-N01,2022-06-20
+OUT-1067,Al-Ahram Dokki 67,Traditional Trade,Greater Cairo,Dokki,Tier C,True,REP-C04,2026-01-30
+OUT-1068,Kiosk 6th of October 68,Traditional Trade,Greater Cairo,6th of October,Tier A,False,REP-C01,2022-06-01
+OUT-1069,Mini Market Luxor 69,Traditional Trade,Upper Egypt,Luxor,Tier C,True,REP-U02,2023-08-08
+OUT-1070,El-Fagr Sidi Gaber 70,Traditional Trade,Alexandria,Sidi Gaber,Tier C,False,REP-A02,2026-03-25
+OUT-1071,Al-Ahram Heliopolis 71,Traditional Trade,Greater Cairo,Heliopolis,Tier C,True,REP-C01,2024-05-05
+OUT-1072,Tiba Agami 72,Traditional Trade,Alexandria,Agami,Tier C,True,REP-A02,2023-09-17
+OUT-1073,El-Amal Dokki 73,Traditional Trade,Greater Cairo,Dokki,Tier C,True,REP-C04,2022-04-29
+OUT-1074,Tiba Sohag 74,Traditional Trade,Upper Egypt,Sohag,Tier C,False,REP-U01,2023-04-15
+OUT-1075,El-Fagr New Cairo 75,Traditional Trade,Greater Cairo,New Cairo,Tier A,True,REP-C05,2024-10-02
+OUT-1076,El-Fagr Port Said 76,Traditional Trade,Canal,Port Said,Tier A,False,REP-N02,2023-06-06
+OUT-1077,Corner Store 6th of October 77,Traditional Trade,Greater Cairo,6th of October,Tier B,True,REP-C02,2023-12-23
+OUT-1078,El-Amal New Cairo 78,Traditional Trade,Greater Cairo,New Cairo,Tier C,False,REP-C04,2023-04-27
+OUT-1079,El-Fagr Montaza 79,Traditional Trade,Alexandria,Montaza,Tier C,True,REP-A03,2023-06-12
+OUT-1080,Tiba Ismailia 80,Traditional Trade,Canal,Ismailia,Tier C,False,REP-N02,2023-02-06
+OUT-1081,El-Amal Sidi Gaber 81,Traditional Trade,Alexandria,Sidi Gaber,Tier C,False,REP-A02,2024-04-13
+OUT-1082,El-Fagr Shubra 82,Traditional Trade,Greater Cairo,Shubra,Tier A,True,REP-C04,2024-04-17
+OUT-1083,Kiosk 6th of October 83,Traditional Trade,Greater Cairo,6th of October,Tier C,False,REP-C04,2024-03-23
+OUT-1084,Super Minya 84,Traditional Trade,Upper Egypt,Minya,Tier C,True,REP-U01,2024-02-04
+OUT-1085,Tiba Shubra 85,Traditional Trade,Greater Cairo,Shubra,Tier C,True,REP-C01,2023-08-31
+OUT-1086,Tiba Montaza 86,Traditional Trade,Alexandria,Montaza,Tier C,True,REP-A03,2022-12-27
+OUT-1087,El-Fagr Agami 87,Traditional Trade,Alexandria,Agami,Tier C,True,REP-A03,2022-11-07
+OUT-1088,Tiba Damanhour 88,Traditional Trade,Delta,Damanhour,Tier C,True,REP-D03,2022-05-24
+OUT-1089,El-Nour New Cairo 89,Traditional Trade,Greater Cairo,New Cairo,Tier C,False,REP-C05,2024-10-13
+OUT-1090,El-Fagr Suez 90,Traditional Trade,Canal,Suez,Tier A,False,REP-N01,2022-05-31
+OUT-1091,El-Fagr Montaza 91,Traditional Trade,Alexandria,Montaza,Tier C,False,REP-A02,2022-10-19
+OUT-1092,Super Minya 92,Traditional Trade,Upper Egypt,Minya,Tier C,False,REP-U01,2022-05-29
+OUT-1093,Tiba Suez 93,Traditional Trade,Canal,Suez,Tier A,False,REP-N01,2023-08-31
+OUT-1094,Tiba Borg El Arab 94,Traditional Trade,Alexandria,Borg El Arab,Tier C,True,REP-A02,2023-12-16
+OUT-1095,El-Amal Port Said 95,Traditional Trade,Canal,Port Said,Tier B,False,REP-N02,2023-07-07
+OUT-1096,El-Salam Nasr City 96,Traditional Trade,Greater Cairo,Nasr City,Tier C,True,REP-C05,2023-08-29
+OUT-1097,El-Nour Port Said 97,Traditional Trade,Canal,Port Said,Tier C,False,REP-N02,2023-06-13
+OUT-1098,El-Amal Maadi 98,Traditional Trade,Greater Cairo,Maadi,Tier B,True,REP-C03,2022-11-06
+OUT-1099,El-Salam Smouha 99,Traditional Trade,Alexandria,Smouha,Tier B,True,REP-A01,2023-09-23
+OUT-1100,Corner Store Nasr City 100,Traditional Trade,Greater Cairo,Nasr City,Tier C,True,REP-C05,2023-02-18
+OUT-1101,Kiosk Sidi Gaber 101,Traditional Trade,Alexandria,Sidi Gaber,Tier B,True,REP-A03,2024-10-14
+OUT-1102,El-Amal Nasr City 102,Traditional Trade,Greater Cairo,Nasr City,Tier B,True,REP-C02,2022-10-05
+OUT-1103,El-Fagr Zagazig 103,Traditional Trade,Delta,Zagazig,Tier C,True,REP-D02,2023-03-22
+OUT-1104,Al-Ahram Maadi 104,Traditional Trade,Greater Cairo,Maadi,Tier C,True,REP-C05,2022-12-08
+OUT-1105,Mini Market Borg El Arab 105,Traditional Trade,Alexandria,Borg El Arab,Tier A,True,REP-A02,2022-05-30
+OUT-1106,Kiosk Luxor 106,Traditional Trade,Upper Egypt,Luxor,Tier B,False,REP-U01,2022-08-14
+OUT-1107,El-Salam Maadi 107,Traditional Trade,Greater Cairo,Maadi,Tier B,False,REP-C01,2022-09-09
+OUT-1108,Corner Store New Cairo 108,Traditional Trade,Greater Cairo,New Cairo,Tier C,False,REP-C03,2023-05-28
+OUT-1109,Corner Store Damanhour 109,Traditional Trade,Delta,Damanhour,Tier C,False,REP-D02,2022-04-25
+OUT-1110,Al-Ahram Nasr City 110,Traditional Trade,Greater Cairo,Nasr City,Tier B,False,REP-C02,2022-05-17
+OUT-1111,Corner Store Shubra 111,Traditional Trade,Greater Cairo,Shubra,Tier C,False,REP-C02,2023-09-01
+OUT-1112,Mini Market Mansoura 112,Traditional Trade,Delta,Mansoura,Tier C,True,REP-D03,2023-02-09
+OUT-1113,Al-Ahram Dokki 113,Traditional Trade,Greater Cairo,Dokki,Tier C,False,REP-C02,2023-04-09
+OUT-1114,Kiosk Tanta 114,Traditional Trade,Delta,Tanta,Tier B,True,REP-D02,2024-11-06
+OUT-1115,Al-Ahram Mansoura 115,Traditional Trade,Delta,Mansoura,Tier C,False,REP-D02,2022-02-06
+OUT-1116,Tiba Heliopolis 116,Traditional Trade,Greater Cairo,Heliopolis,Tier C,False,REP-C02,2023-12-27
+OUT-1117,Al-Ahram Zagazig 117,Traditional Trade,Delta,Zagazig,Tier B,True,REP-D02,2022-06-19
+OUT-1118,Super Luxor 118,Traditional Trade,Upper Egypt,Luxor,Tier C,True,REP-U01,2023-04-04
+OUT-1119,Mini Market New Cairo 119,Traditional Trade,Greater Cairo,New Cairo,Tier B,False,REP-C01,2022-01-29
+OUT-1120,Super Mansoura 120,Traditional Trade,Delta,Mansoura,Tier A,True,REP-D03,2026-04-09
+OUT-1121,Kiosk Tanta 121,Traditional Trade,Delta,Tanta,Tier B,True,REP-D03,2022-03-05
+OUT-1122,Tiba Maadi 122,Traditional Trade,Greater Cairo,Maadi,Tier A,False,REP-C01,2023-05-25
+OUT-1123,El-Fagr Nasr City 123,Traditional Trade,Greater Cairo,Nasr City,Tier A,True,REP-C05,2023-08-20
+OUT-1124,Al-Ahram Maadi 124,Traditional Trade,Greater Cairo,Maadi,Tier C,False,REP-C03,2026-01-01
+OUT-1125,El-Nour Damanhour 125,Traditional Trade,Delta,Damanhour,Tier C,False,REP-D02,2024-01-06
+OUT-1126,Mini Market Shubra 126,Traditional Trade,Greater Cairo,Shubra,Tier C,True,REP-C01,2025-03-19
+OUT-1127,Kiosk Heliopolis 127,Traditional Trade,Greater Cairo,Heliopolis,Tier A,False,REP-C01,2023-02-12
+OUT-1128,Tiba Tanta 128,Traditional Trade,Delta,Tanta,Tier A,True,REP-D02,2023-06-10
+OUT-1129,El-Nour Zagazig 129,Traditional Trade,Delta,Zagazig,Tier B,True,REP-D03,2024-03-12
+OUT-1130,Kiosk Heliopolis 130,Traditional Trade,Greater Cairo,Heliopolis,Tier C,True,REP-C01,2025-05-15
+OUT-1131,El-Salam Montaza 131,Traditional Trade,Alexandria,Montaza,Tier C,True,REP-A02,2022-06-13
+OUT-1132,Super Damanhour 132,Traditional Trade,Delta,Damanhour,Tier B,True,REP-D02,2024-07-01
+OUT-1133,Super Zagazig 133,Traditional Trade,Delta,Zagazig,Tier C,True,REP-D03,2023-12-22
+OUT-1134,Al-Ahram Mansoura 134,Traditional Trade,Delta,Mansoura,Tier B,False,REP-D03,2024-03-24
+OUT-1135,Tiba Sidi Gaber 135,Traditional Trade,Alexandria,Sidi Gaber,Tier A,False,REP-A03,2022-03-13
+OUT-1136,Super Borg El Arab 136,Traditional Trade,Alexandria,Borg El Arab,Tier C,False,REP-A02,2024-10-11
+OUT-1137,El-Fagr Damanhour 137,Traditional Trade,Delta,Damanhour,Tier C,False,REP-D01,2024-09-13
+OUT-1138,El-Salam Heliopolis 138,Traditional Trade,Greater Cairo,Heliopolis,Tier C,False,REP-C02,2022-02-01
+OUT-1139,El-Fagr New Cairo 139,Traditional Trade,Greater Cairo,New Cairo,Tier A,True,REP-C05,2022-06-26
+OUT-1140,Kiosk Borg El Arab 140,Traditional Trade,Alexandria,Borg El Arab,Tier A,True,REP-A02,2022-12-20
+OUT-1141,Super New Cairo 141,Traditional Trade,Greater Cairo,New Cairo,Tier C,False,REP-C04,2024-10-27
+OUT-1142,Al-Ahram New Cairo 142,Traditional Trade,Greater Cairo,New Cairo,Tier C,True,REP-C02,2023-04-12
+OUT-1143,El-Nour New Cairo 143,Traditional Trade,Greater Cairo,New Cairo,Tier C,False,REP-C01,2024-03-24
+OUT-1144,El-Salam Sidi Gaber 144,Traditional Trade,Alexandria,Sidi Gaber,Tier A,True,REP-A03,2024-06-30
+OUT-1145,Tiba Minya 145,Traditional Trade,Upper Egypt,Minya,Tier A,False,REP-U01,2024-11-05
+OUT-1146,El-Nour Agami 146,Traditional Trade,Alexandria,Agami,Tier C,True,REP-A03,2022-03-16
+OUT-1147,Corner Store 6th of October 147,Traditional Trade,Greater Cairo,6th of October,Tier B,False,REP-C05,2022-12-15
+OUT-1148,El-Amal Mansoura 148,Traditional Trade,Delta,Mansoura,Tier C,True,REP-D02,2024-10-17
+OUT-1149,Super Damanhour 149,Traditional Trade,Delta,Damanhour,Tier C,False,REP-D03,2022-11-29
+OUT-1150,Al-Ahram Shubra 150,Traditional Trade,Greater Cairo,Shubra,Tier B,True,REP-C01,2024-10-26
+OUT-1151,El-Salam Zagazig 151,Traditional Trade,Delta,Zagazig,Tier C,True,REP-D01,2023-12-04
+OUT-1152,El-Salam Zagazig 152,Traditional Trade,Delta,Zagazig,Tier B,False,REP-D01,2024-03-02
+OUT-1153,Tiba Mansoura 153,Traditional Trade,Delta,Mansoura,Tier B,False,REP-D03,2025-07-09
+OUT-1154,El-Fagr Sohag 154,Traditional Trade,Upper Egypt,Sohag,Tier B,True,REP-U02,2024-10-12
+OUT-1155,Al-Ahram 6th of October 155,Traditional Trade,Greater Cairo,6th of October,Tier B,False,REP-C05,2024-09-02
+OUT-1156,Tiba Borg El Arab 156,Traditional Trade,Alexandria,Borg El Arab,Tier C,True,REP-A03,2024-07-11
+OUT-1157,El-Salam Heliopolis 157,Traditional Trade,Greater Cairo,Heliopolis,Tier C,False,REP-C01,2024-11-08
+OUT-1158,Mini Market Dokki 158,Traditional Trade,Greater Cairo,Dokki,Tier C,True,REP-C02,2023-11-25
+OUT-1159,El-Nour Dokki 159,Traditional Trade,Greater Cairo,Dokki,Tier A,True,REP-C02,2022-12-29
+OUT-1160,Kiosk Dokki 160,Traditional Trade,Greater Cairo,Dokki,Tier B,True,REP-C04,2025-06-21
+OUT-1161,Tiba Minya 161,Traditional Trade,Upper Egypt,Minya,Tier A,True,REP-U02,2022-10-21
+OUT-1162,El-Amal Montaza 162,Traditional Trade,Alexandria,Montaza,Tier C,True,REP-A02,2022-04-11
+OUT-1163,Kiosk Borg El Arab 163,Traditional Trade,Alexandria,Borg El Arab,Tier C,False,REP-A02,2023-02-16
+OUT-1164,Tiba Maadi 164,Traditional Trade,Greater Cairo,Maadi,Tier B,True,REP-C01,2023-05-01
+OUT-1165,El-Amal Port Said 165,Traditional Trade,Canal,Port Said,Tier C,True,REP-N02,2022-04-17
+OUT-1166,Super Montaza 166,Traditional Trade,Alexandria,Montaza,Tier B,True,REP-A03,2022-08-21
+OUT-1167,Super Zagazig 167,Traditional Trade,Delta,Zagazig,Tier A,True,REP-D03,2023-05-23
+OUT-1168,Kiosk New Cairo 168,Traditional Trade,Greater Cairo,New Cairo,Tier C,True,REP-C01,2022-04-20
+OUT-1169,Kiosk Damietta 169,Traditional Trade,Delta,Damietta,Tier C,True,REP-D02,2023-02-07
+OUT-1170,Super Mansoura 170,Traditional Trade,Delta,Mansoura,Tier C,False,REP-D01,2024-03-21
+OUT-1171,Al-Ahram Tanta 171,Traditional Trade,Delta,Tanta,Tier C,True,REP-D01,2024-03-22
+OUT-1172,El-Fagr Dokki 172,Traditional Trade,Greater Cairo,Dokki,Tier A,True,REP-C01,2023-12-14
+OUT-1173,El-Amal 6th of October 173,Traditional Trade,Greater Cairo,6th of October,Tier C,False,REP-C02,2023-08-28
+OUT-1174,Corner Store Tanta 174,Traditional Trade,Delta,Tanta,Tier B,True,REP-D02,2022-03-09
+OUT-1175,El-Fagr Nasr City 175,Traditional Trade,Greater Cairo,Nasr City,Tier A,False,REP-C01,2022-12-15
+OUT-1176,Tiba Heliopolis 176,Traditional Trade,Greater Cairo,Heliopolis,Tier A,False,REP-C03,2023-08-26
+OUT-1177,Kiosk Nasr City 177,Traditional Trade,Greater Cairo,Nasr City,Tier B,True,REP-C04,2023-05-05
+OUT-1178,El-Fagr Shubra 178,Traditional Trade,Greater Cairo,Shubra,Tier C,True,REP-C01,2022-12-22
+OUT-1179,Mini Market Borg El Arab 179,Traditional Trade,Alexandria,Borg El Arab,Tier A,True,REP-A01,2024-10-08
+OUT-1180,El-Amal Zagazig 180,Traditional Trade,Delta,Zagazig,Tier B,False,REP-D02,2024-10-01
+OUT-1181,Corner Store Suez 181,Traditional Trade,Canal,Suez,Tier C,True,REP-N01,2024-06-20
+OUT-1182,El-Salam Agami 182,Traditional Trade,Alexandria,Agami,Tier C,True,REP-A01,2024-04-24
+OUT-1183,El-Nour Tanta 183,Traditional Trade,Delta,Tanta,Tier C,False,REP-D03,2025-05-15
+OUT-1184,El-Fagr Heliopolis 184,Traditional Trade,Greater Cairo,Heliopolis,Tier B,True,REP-C03,2024-06-07
+OUT-1185,El-Fagr Damietta 185,Traditional Trade,Delta,Damietta,Tier C,True,REP-D03,2025-02-17
+OUT-1186,Corner Store Tanta 186,Traditional Trade,Delta,Tanta,Tier C,False,REP-D01,2022-12-23
+OUT-1187,Super Zagazig 187,Traditional Trade,Delta,Zagazig,Tier B,False,REP-D01,2024-07-16
+OUT-1188,Corner Store Tanta 188,Traditional Trade,Delta,Tanta,Tier C,False,REP-D02,2022-02-07
+OUT-1189,Corner Store Nasr City 189,Traditional Trade,Greater Cairo,Nasr City,Tier A,True,REP-C04,2022-01-19
+OUT-1190,Super 6th of October 190,Traditional Trade,Greater Cairo,6th of October,Tier A,False,REP-C02,2026-03-21
+OUT-1191,Kiosk Aswan 191,Traditional Trade,Upper Egypt,Aswan,Tier B,True,REP-U02,2023-02-10
+OUT-1192,Mini Market Dokki 192,Traditional Trade,Greater Cairo,Dokki,Tier B,True,REP-C01,2024-06-19
+OUT-1193,Mini Market Suez 193,Traditional Trade,Canal,Suez,Tier B,True,REP-N02,2024-05-03
+OUT-1194,Kiosk Smouha 194,Traditional Trade,Alexandria,Smouha,Tier C,True,REP-A03,2023-01-16
+OUT-1195,Mini Market Mansoura 195,Traditional Trade,Delta,Mansoura,Tier B,True,REP-D03,2022-08-14
+OUT-1196,El-Fagr Dokki 196,Traditional Trade,Greater Cairo,Dokki,Tier C,True,REP-C01,2023-09-06
+OUT-1197,Super Shubra 197,Traditional Trade,Greater Cairo,Shubra,Tier B,False,REP-C04,2024-03-24
+OUT-1198,Corner Store Agami 198,Traditional Trade,Alexandria,Agami,Tier B,True,REP-A01,2024-06-29
+OUT-1199,Corner Store Maadi 199,Traditional Trade,Greater Cairo,Maadi,Tier A,True,REP-C02,2024-04-05
+OUT-1200,Super Zagazig 200,Traditional Trade,Delta,Zagazig,Tier B,True,REP-D01,2023-01-02
+OUT-1201,Al-Ahram Nasr City 201,Traditional Trade,Greater Cairo,Nasr City,Tier C,True,REP-C03,2023-03-01
+OUT-1202,Tiba 6th of October 202,Traditional Trade,Greater Cairo,6th of October,Tier B,False,REP-C05,2024-01-03
+OUT-1203,Corner Store Zagazig 203,Traditional Trade,Delta,Zagazig,Tier A,True,REP-D03,2022-02-06
+OUT-1204,El-Salam Nasr City 204,Traditional Trade,Greater Cairo,Nasr City,Tier A,False,REP-C05,2023-09-08
+OUT-1205,Kiosk Minya 205,Traditional Trade,Upper Egypt,Minya,Tier B,True,REP-U02,2026-02-07
+OUT-1206,El-Amal Nasr City 206,Traditional Trade,Greater Cairo,Nasr City,Tier C,False,REP-C05,2023-11-27
+OUT-1207,Corner Store Smouha 207,Traditional Trade,Alexandria,Smouha,Tier B,True,REP-A01,2023-08-23
+OUT-1208,Corner Store Borg El Arab 208,Traditional Trade,Alexandria,Borg El Arab,Tier C,False,REP-A03,2024-09-15
+OUT-1209,Mini Market 6th of October 209,Traditional Trade,Greater Cairo,6th of October,Tier B,False,REP-C03,2023-01-03
+OUT-1210,El-Nour Borg El Arab 210,Traditional Trade,Alexandria,Borg El Arab,Tier C,True,REP-A02,2022-01-10
+OUT-1211,Tiba Zagazig 211,Traditional Trade,Delta,Zagazig,Tier B,True,REP-D02,2022-05-04
+OUT-1212,Corner Store Damanhour 212,Traditional Trade,Delta,Damanhour,Tier C,False,REP-D02,2024-05-15
+OUT-1213,Mini Market New Cairo 213,Traditional Trade,Greater Cairo,New Cairo,Tier C,True,REP-C01,2022-05-07
+OUT-1214,Super Damanhour 214,Traditional Trade,Delta,Damanhour,Tier B,True,REP-D01,2024-05-18
+OUT-1215,Al-Ahram Maadi 215,Traditional Trade,Greater Cairo,Maadi,Tier C,True,REP-C02,2022-12-10
+OUT-1216,Super New Cairo 216,Traditional Trade,Greater Cairo,New Cairo,Tier C,False,REP-C02,2023-03-14
+OUT-1217,Tiba 6th of October 217,Traditional Trade,Greater Cairo,6th of October,Tier B,True,REP-C02,2025-01-12
+OUT-1218,Mini Market 6th of October 218,Traditional Trade,Greater Cairo,6th of October,Tier B,False,REP-C03,2022-11-29
+OUT-1219,Tiba Zagazig 219,Traditional Trade,Delta,Zagazig,Tier A,False,REP-D01,2022-08-24
+OUT-1220,Kiosk Montaza 220,Traditional Trade,Alexandria,Montaza,Tier C,True,REP-A03,2022-08-14
+OUT-1221,Al-Ahram Nasr City 221,Traditional Trade,Greater Cairo,Nasr City,Tier C,False,REP-C02,2024-01-07
+OUT-1222,Kiosk Dokki 222,Traditional Trade,Greater Cairo,Dokki,Tier A,True,REP-C03,2024-03-20
+OUT-1223,El-Amal Mansoura 223,Traditional Trade,Delta,Mansoura,Tier C,False,REP-D01,2024-08-08
+OUT-1224,El-Nour Zagazig 224,Traditional Trade,Delta,Zagazig,Tier A,False,REP-D02,2024-09-17
+OUT-1225,El-Amal Nasr City 225,Traditional Trade,Greater Cairo,Nasr City,Tier B,True,REP-C04,2022-06-13
+OUT-1226,El-Amal Tanta 226,Traditional Trade,Delta,Tanta,Tier C,False,REP-D01,2022-07-14
+OUT-1227,Corner Store Heliopolis 227,Traditional Trade,Greater Cairo,Heliopolis,Tier B,False,REP-C04,2025-04-06
+OUT-1228,El-Amal Damanhour 228,Traditional Trade,Delta,Damanhour,Tier C,False,REP-D03,2022-04-12
+OUT-1229,Al-Ahram Nasr City 229,Traditional Trade,Greater Cairo,Nasr City,Tier A,True,REP-C01,2026-03-15
+OUT-1230,Mini Market Montaza 230,Traditional Trade,Alexandria,Montaza,Tier B,True,REP-A03,2024-01-16
+OUT-1231,Tanta Bakery & Cafe 1,HoReCa,Delta,Tanta,Tier C,False,REP-D02,2023-09-11
+OUT-1232,Luxor Seafood 2,HoReCa,Upper Egypt,Luxor,Tier B,True,REP-U02,2023-05-27
+OUT-1233,Tanta Grill 3,HoReCa,Delta,Tanta,Tier B,True,REP-D02,2023-04-14
+OUT-1234,Minya Bistro 4,HoReCa,Upper Egypt,Minya,Tier A,True,REP-U02,2024-02-20
+OUT-1235,Smouha Clubhouse 5,HoReCa,Alexandria,Smouha,Tier C,True,REP-A02,2022-09-02
+OUT-1236,Tanta Clubhouse 6,HoReCa,Delta,Tanta,Tier B,True,REP-D02,2022-03-21
+OUT-1237,Nasr City Grill 7,HoReCa,Greater Cairo,Nasr City,Tier C,True,REP-C03,2023-04-29
+OUT-1238,Heliopolis Lounge 8,HoReCa,Greater Cairo,Heliopolis,Tier C,True,REP-C05,2024-02-18
+OUT-1239,New Cairo Cafe 9,HoReCa,Greater Cairo,New Cairo,Tier A,True,REP-C02,2024-10-28
+OUT-1240,Maadi Lounge 10,HoReCa,Greater Cairo,Maadi,Tier B,True,REP-C01,2024-02-21
+OUT-1241,Damietta Bistro 11,HoReCa,Delta,Damietta,Tier B,True,REP-D03,2023-03-29
+OUT-1242,New Cairo Koshary & Grill 12,HoReCa,Greater Cairo,New Cairo,Tier A,True,REP-C04,2022-12-04
+OUT-1243,Agami Bakery & Cafe 13,HoReCa,Alexandria,Agami,Tier A,True,REP-A02,2023-09-19
+OUT-1244,Smouha Seafood 14,HoReCa,Alexandria,Smouha,Tier B,True,REP-A01,2023-07-19
+OUT-1245,Mansoura Bistro 15,HoReCa,Delta,Mansoura,Tier B,True,REP-D01,2024-08-20
+OUT-1246,Asyut Koshary & Grill 16,HoReCa,Upper Egypt,Asyut,Tier B,True,REP-U01,2023-02-18
+OUT-1247,Tanta Roastery 17,HoReCa,Delta,Tanta,Tier B,True,REP-D01,2025-12-12
+OUT-1248,Heliopolis Grill 18,HoReCa,Greater Cairo,Heliopolis,Tier A,True,REP-C02,2024-06-21
+OUT-1249,Aswan Clubhouse 19,HoReCa,Upper Egypt,Aswan,Tier B,True,REP-U02,2023-01-31
+OUT-1250,Sohag Bakery & Cafe 20,HoReCa,Upper Egypt,Sohag,Tier C,True,REP-U01,2023-09-16
+OUT-1251,Tanta Grill 21,HoReCa,Delta,Tanta,Tier A,True,REP-D03,2022-09-27
+OUT-1252,Sidi Gaber Lounge 22,HoReCa,Alexandria,Sidi Gaber,Tier A,True,REP-A02,2024-10-23
+OUT-1253,Damanhour Lounge 23,HoReCa,Delta,Damanhour,Tier C,True,REP-D02,2023-11-01
+OUT-1254,Maadi Grill 24,HoReCa,Greater Cairo,Maadi,Tier C,False,REP-C05,2025-04-25
+OUT-1255,New Cairo Roastery 25,HoReCa,Greater Cairo,New Cairo,Tier B,False,REP-C03,2023-05-20
+OUT-1256,Maadi Koshary & Grill 26,HoReCa,Greater Cairo,Maadi,Tier C,True,REP-C03,2023-05-29
+OUT-1257,Agami Clubhouse 27,HoReCa,Alexandria,Agami,Tier C,True,REP-A01,2022-10-06
+OUT-1258,Zagazig Clubhouse 28,HoReCa,Delta,Zagazig,Tier A,True,REP-D02,2024-02-02
+OUT-1259,Shubra Seafood 29,HoReCa,Greater Cairo,Shubra,Tier B,True,REP-C03,2022-04-16
+OUT-1260,Maadi Bakery & Cafe 30,HoReCa,Greater Cairo,Maadi,Tier B,False,REP-C05,2024-01-23
+OUT-1261,Ismailia Grill 31,HoReCa,Canal,Ismailia,Tier C,True,REP-N01,2023-04-11
+OUT-1262,Heliopolis Grill 32,HoReCa,Greater Cairo,Heliopolis,Tier B,True,REP-C04,2023-02-18
+OUT-1263,Luxor Cafe 33,HoReCa,Upper Egypt,Luxor,Tier C,True,REP-U01,2022-11-15
+OUT-1264,Damietta Koshary & Grill 34,HoReCa,Delta,Damietta,Tier B,True,REP-D03,2026-02-22
+OUT-1265,Asyut Grill 35,HoReCa,Upper Egypt,Asyut,Tier A,True,REP-U01,2025-03-22
+OUT-1266,Suez Roastery 36,HoReCa,Canal,Suez,Tier C,False,REP-N02,2023-02-23
+OUT-1267,Asyut Lounge 37,HoReCa,Upper Egypt,Asyut,Tier B,True,REP-U02,2023-03-06
+OUT-1268,6th of October Bakery & Cafe 38,HoReCa,Greater Cairo,6th of October,Tier B,True,REP-C03,2022-05-14
+OUT-1269,Heliopolis Seafood 39,HoReCa,Greater Cairo,Heliopolis,Tier B,True,REP-C02,2025-10-28
+OUT-1270,Borg El Arab Koshary & Grill 40,HoReCa,Alexandria,Borg El Arab,Tier A,True,REP-A01,2024-03-15
+OUT-1271,Nasr City Bistro 41,HoReCa,Greater Cairo,Nasr City,Tier A,True,REP-C02,2022-01-14
+OUT-1272,Asyut Grill 42,HoReCa,Upper Egypt,Asyut,Tier B,True,REP-U02,2022-12-08
+OUT-1273,Dokki Lounge 43,HoReCa,Greater Cairo,Dokki,Tier C,False,REP-C02,2023-01-02
+OUT-1274,Zagazig Lounge 44,HoReCa,Delta,Zagazig,Tier B,True,REP-D02,2023-03-21
+OUT-1275,Dokki Bakery & Cafe 45,HoReCa,Greater Cairo,Dokki,Tier B,True,REP-C04,2023-12-04
+OUT-1276,6th of October Bakery & Cafe 46,HoReCa,Greater Cairo,6th of October,Tier A,True,REP-C05,2023-11-02
+OUT-1277,Sidi Gaber Seafood 47,HoReCa,Alexandria,Sidi Gaber,Tier C,True,REP-A03,2023-03-02
+OUT-1278,6th of October Grill 48,HoReCa,Greater Cairo,6th of October,Tier C,True,REP-C05,2022-12-04
+OUT-1279,Dokki Cafe 49,HoReCa,Greater Cairo,Dokki,Tier C,True,REP-C05,2024-08-15
+OUT-1280,Dokki Koshary & Grill 50,HoReCa,Greater Cairo,Dokki,Tier C,True,REP-C05,2023-07-06
+OUT-1281,Shubra Bistro 51,HoReCa,Greater Cairo,Shubra,Tier A,False,REP-C03,2022-06-08
+OUT-1282,Nasr City Clubhouse 52,HoReCa,Greater Cairo,Nasr City,Tier B,True,REP-C02,2025-02-24
+OUT-1283,Montaza Seafood 53,HoReCa,Alexandria,Montaza,Tier A,True,REP-A03,2023-06-03
+OUT-1284,Smouha Clubhouse 54,HoReCa,Alexandria,Smouha,Tier A,True,REP-A01,2025-02-27
+OUT-1285,Dokki Roastery 55,HoReCa,Greater Cairo,Dokki,Tier B,True,REP-C05,2024-06-23
+OUT-1286,Montaza Roastery 56,HoReCa,Alexandria,Montaza,Tier C,True,REP-A01,2023-01-17
+OUT-1287,Dokki Grill 57,HoReCa,Greater Cairo,Dokki,Tier B,True,REP-C04,2023-12-18
+OUT-1288,Nasr City Lounge 58,HoReCa,Greater Cairo,Nasr City,Tier B,True,REP-C02,2024-11-02
+OUT-1289,Borg El Arab Clubhouse 59,HoReCa,Alexandria,Borg El Arab,Tier B,True,REP-A03,2023-06-08
+OUT-1290,Maadi Koshary & Grill 60,HoReCa,Greater Cairo,Maadi,Tier C,True,REP-C04,2022-09-19
+OUT-1291,New Cairo Cafe 61,HoReCa,Greater Cairo,New Cairo,Tier B,True,REP-C03,2023-06-09
+OUT-1292,Asyut Clubhouse 62,HoReCa,Upper Egypt,Asyut,Tier B,True,REP-U01,2023-08-26
+OUT-1293,Shubra Cafe 63,HoReCa,Greater Cairo,Shubra,Tier C,True,REP-C04,2022-06-13
+OUT-1294,Dokki Bakery & Cafe 64,HoReCa,Greater Cairo,Dokki,Tier B,True,REP-C05,2025-04-11
+OUT-1295,Zagazig Lounge 65,HoReCa,Delta,Zagazig,Tier B,True,REP-D02,2022-09-13
+OUT-1296,Minya Bistro 66,HoReCa,Upper Egypt,Minya,Tier A,True,REP-U02,2024-05-19
+OUT-1297,Nasr City Roastery 67,HoReCa,Greater Cairo,Nasr City,Tier B,True,REP-C05,2023-12-16
+OUT-1298,Port Said Seafood 68,HoReCa,Canal,Port Said,Tier B,False,REP-N02,2023-01-09
+OUT-1299,Maadi Grill 69,HoReCa,Greater Cairo,Maadi,Tier B,True,REP-C03,2024-06-02
+OUT-1300,Shubra Lounge 70,HoReCa,Greater Cairo,Shubra,Tier C,True,REP-C01,2023-09-19
+OUT-1301,Heliopolis Koshary & Grill 71,HoReCa,Greater Cairo,Heliopolis,Tier B,True,REP-C03,2024-01-13
+OUT-1302,Port Said Roastery 72,HoReCa,Canal,Port Said,Tier B,False,REP-N01,2024-09-11
+OUT-1303,Tanta Cafe 73,HoReCa,Delta,Tanta,Tier C,False,REP-D01,2024-01-21
+OUT-1304,Maadi Seafood 74,HoReCa,Greater Cairo,Maadi,Tier A,True,REP-C03,2024-06-17
+OUT-1305,Luxor Seafood 75,HoReCa,Upper Egypt,Luxor,Tier A,True,REP-U02,2025-07-25
+OUT-1306,New Cairo Koshary & Grill 76,HoReCa,Greater Cairo,New Cairo,Tier C,True,REP-C04,2023-09-04
+OUT-1307,Sohag Clubhouse 77,HoReCa,Upper Egypt,Sohag,Tier B,True,REP-U02,2025-10-23
+OUT-1308,Dokki Clubhouse 78,HoReCa,Greater Cairo,Dokki,Tier A,False,REP-C05,2025-12-09
+OUT-1309,Heliopolis Cafe 79,HoReCa,Greater Cairo,Heliopolis,Tier C,True,REP-C05,2023-10-01
+OUT-1310,Shubra Grill 80,HoReCa,Greater Cairo,Shubra,Tier B,True,REP-C01,2022-06-16
+OUT-1311,Zagazig Bistro 81,HoReCa,Delta,Zagazig,Tier A,True,REP-D03,2025-02-05
+OUT-1312,Shubra Cafe 82,HoReCa,Greater Cairo,Shubra,Tier A,True,REP-C02,2023-11-09
+OUT-1313,Damanhour Lounge 83,HoReCa,Delta,Damanhour,Tier A,True,REP-D03,2023-04-14
+OUT-1314,Heliopolis Seafood 84,HoReCa,Greater Cairo,Heliopolis,Tier A,True,REP-C03,2026-01-30
+OUT-1315,Nasr City Roastery 85,HoReCa,Greater Cairo,Nasr City,Tier B,True,REP-C04,2023-06-10
+OUT-1316,Maadi Roastery 86,HoReCa,Greater Cairo,Maadi,Tier A,True,REP-C04,2022-11-03
+OUT-1317,Borg El Arab Cafe 87,HoReCa,Alexandria,Borg El Arab,Tier B,True,REP-A01,2024-10-29
+OUT-1318,Minya Clubhouse 88,HoReCa,Upper Egypt,Minya,Tier B,False,REP-U02,2023-11-13
+OUT-1319,NileMart - Shubra #1,Modern Trade,Greater Cairo,Shubra,Tier A,True,REP-C02,2023-08-30
+OUT-1320,HyperDelta - 6th of October #2,Modern Trade,Greater Cairo,6th of October,Tier A,True,REP-C03,2024-10-06
+OUT-1321,ElBaraka Market - Damanhour #3,Modern Trade,Delta,Damanhour,Tier A,True,REP-D01,2023-04-20
+OUT-1322,MetroPlus - New Cairo #4,Modern Trade,Greater Cairo,New Cairo,Tier B,True,REP-C02,2024-06-11
+OUT-1323,NileMart - Mansoura #5,Modern Trade,Delta,Mansoura,Tier A,True,REP-D02,2023-01-13
+OUT-1324,NileMart - Minya #6,Modern Trade,Upper Egypt,Minya,Tier B,True,REP-U02,2024-06-19
+OUT-1325,FreshBasket - Tanta #7,Modern Trade,Delta,Tanta,Tier B,True,REP-D03,2022-06-22
+OUT-1326,HyperDelta - Ismailia #8,Modern Trade,Canal,Ismailia,Tier A,True,REP-N02,2022-02-11
+OUT-1327,MetroPlus - Mansoura #9,Modern Trade,Delta,Mansoura,Tier A,True,REP-D03,2022-04-24
+OUT-1328,CityPlaza Market - Smouha #1,Modern Trade,Alexandria,Smouha,Tier A,True,REP-A03,2022-08-02
+OUT-1329,MetroPlus - Heliopolis #2,Modern Trade,Greater Cairo,Heliopolis,Tier A,True,REP-C05,2023-07-07
+OUT-1330,HyperDelta - Zagazig #3,Modern Trade,Delta,Zagazig,Tier A,True,REP-D03,2024-02-12
+OUT-1331,MetroPlus - Sohag #4,Modern Trade,Upper Egypt,Sohag,Tier B,True,REP-U02,2023-12-27
+OUT-1332,MetroPlus - Zagazig #5,Modern Trade,Delta,Zagazig,Tier B,True,REP-D02,2024-03-16
+OUT-1333,FreshBasket - Aswan #6,Modern Trade,Upper Egypt,Aswan,Tier A,True,REP-U02,2022-01-16
+OUT-1334,MetroPlus - Sidi Gaber #7,Modern Trade,Alexandria,Sidi Gaber,Tier A,True,REP-A02,2023-04-08
+OUT-1335,FreshBasket - Damietta #8,Modern Trade,Delta,Damietta,Tier B,True,REP-D02,2024-09-04
+OUT-1336,HyperDelta - Montaza #9,Modern Trade,Alexandria,Montaza,Tier A,True,REP-A03,2022-08-13
+OUT-1337,HyperDelta - Ismailia #1,Modern Trade,Canal,Ismailia,Tier B,True,REP-N02,2022-08-08
+OUT-1338,FreshBasket - Heliopolis #2,Modern Trade,Greater Cairo,Heliopolis,Tier A,True,REP-C02,2023-09-19
+OUT-1339,HyperDelta - Damietta #3,Modern Trade,Delta,Damietta,Tier B,True,REP-D01,2025-05-03
+OUT-1340,HyperDelta - Port Said #4,Modern Trade,Canal,Port Said,Tier B,True,REP-N02,2025-03-03
+OUT-1341,HyperDelta - Maadi #5,Modern Trade,Greater Cairo,Maadi,Tier A,True,REP-C01,2024-03-07
+OUT-1342,ElBaraka Market - Damanhour #6,Modern Trade,Delta,Damanhour,Tier A,True,REP-D02,2025-12-28
+OUT-1343,NileMart - Tanta #7,Modern Trade,Delta,Tanta,Tier B,True,REP-D02,2024-06-04
+OUT-1344,HyperDelta - Montaza #8,Modern Trade,Alexandria,Montaza,Tier B,True,REP-A03,2022-01-27
+OUT-1345,ElBaraka Market - Agami #9,Modern Trade,Alexandria,Agami,Tier A,True,REP-A02,2023-05-28
+OUT-1346,HyperDelta - Luxor #1,Modern Trade,Upper Egypt,Luxor,Tier A,True,REP-U02,2022-04-19
+OUT-1347,HyperDelta - Nasr City #2,Modern Trade,Greater Cairo,Nasr City,Tier B,True,REP-C03,2024-05-13
+OUT-1348,MetroPlus - Heliopolis #3,Modern Trade,Greater Cairo,Heliopolis,Tier B,True,REP-C05,2023-09-18
+OUT-1349,ElBaraka Market - Tanta #4,Modern Trade,Delta,Tanta,Tier B,True,REP-D03,2023-02-14
+OUT-1350,HyperDelta - Zagazig #5,Modern Trade,Delta,Zagazig,Tier A,True,REP-D02,2022-08-11
+OUT-1351,FreshBasket - Nasr City #6,Modern Trade,Greater Cairo,Nasr City,Tier A,True,REP-C01,2022-09-10
+OUT-1352,HyperDelta - Minya #7,Modern Trade,Upper Egypt,Minya,Tier B,True,REP-U02,2022-04-06
+OUT-1353,HyperDelta - Borg El Arab #8,Modern Trade,Alexandria,Borg El Arab,Tier A,True,REP-A02,2024-04-08
+OUT-1354,MetroPlus - Mansoura #9,Modern Trade,Delta,Mansoura,Tier A,True,REP-D01,2024-08-05
+OUT-1355,MetroPlus - Nasr City #1,Modern Trade,Greater Cairo,Nasr City,Tier B,True,REP-C02,2023-11-03
+OUT-1356,CityPlaza Market - Sohag #2,Modern Trade,Upper Egypt,Sohag,Tier A,True,REP-U01,2025-07-27
+OUT-1357,ElBaraka Market - Smouha #3,Modern Trade,Alexandria,Smouha,Tier A,True,REP-A01,2024-02-19
+OUT-1358,CityPlaza Market - Shubra #4,Modern Trade,Greater Cairo,Shubra,Tier A,True,REP-C01,2022-06-29
+OUT-1359,NileMart - Montaza #5,Modern Trade,Alexandria,Montaza,Tier B,True,REP-A02,2023-11-27
+OUT-1360,NileMart - Port Said #6,Modern Trade,Canal,Port Said,Tier B,True,REP-N01,2024-10-18
+OUT-1361,MetroPlus - Borg El Arab #7,Modern Trade,Alexandria,Borg El Arab,Tier B,True,REP-A02,2024-10-30
+OUT-1362,ElBaraka Market - Dokki #8,Modern Trade,Greater Cairo,Dokki,Tier B,True,REP-C01,2024-10-10
+OUT-1363,MetroPlus - Montaza #9,Modern Trade,Alexandria,Montaza,Tier B,True,REP-A03,2024-04-08
+OUT-1364,MetroPlus - Sohag #1,Modern Trade,Upper Egypt,Sohag,Tier A,True,REP-U01,2023-06-25
+OUT-1365,ElBaraka Market - New Cairo #2,Modern Trade,Greater Cairo,New Cairo,Tier B,True,REP-C03,2022-09-27
+OUT-1366,CityPlaza Market - Mansoura #3,Modern Trade,Delta,Mansoura,Tier B,True,REP-D03,2023-12-02
+OUT-1367,CityPlaza Market - Dokki #4,Modern Trade,Greater Cairo,Dokki,Tier B,True,REP-C02,2024-11-13
+OUT-1368,MetroPlus - Heliopolis #5,Modern Trade,Greater Cairo,Heliopolis,Tier A,True,REP-C03,2022-09-19
+OUT-1369,NileMart - Damanhour #6,Modern Trade,Delta,Damanhour,Tier A,True,REP-D02,2024-06-17
+OUT-1370,MetroPlus - Dokki #7,Modern Trade,Greater Cairo,Dokki,Tier A,True,REP-C04,2022-06-13
+OUT-1371,United Beverage Supply (Dokki),Wholesale,Greater Cairo,Dokki,Tier A,False,REP-C01,2025-12-25
+OUT-1372,United Beverage Supply (Damanhour),Wholesale,Delta,Damanhour,Tier A,False,REP-D03,2023-10-23
+OUT-1373,Al-Mottaheda (Damanhour),Wholesale,Delta,Damanhour,Tier A,False,REP-D02,2022-12-09
+OUT-1374,Nile Valley Distributors (Nasr City),Wholesale,Greater Cairo,Nasr City,Tier A,False,REP-C03,2023-09-26
+OUT-1375,Al-Mottaheda (Suez),Wholesale,Canal,Suez,Tier A,False,REP-N01,2024-09-26
+OUT-1376,Nile Valley Distributors (Damietta),Wholesale,Delta,Damietta,Tier B,False,REP-D01,2024-05-01
+OUT-1377,Nile Valley Distributors (Sidi Gaber),Wholesale,Alexandria,Sidi Gaber,Tier A,False,REP-A02,2022-08-25
+OUT-1378,Nile Valley Distributors (Shubra),Wholesale,Greater Cairo,Shubra,Tier A,False,REP-C03,2022-09-29
+OUT-1379,Al-Fath Wholesale (Nasr City),Wholesale,Greater Cairo,Nasr City,Tier A,False,REP-C05,2023-06-25
+OUT-1380,Nile Valley Distributors (Asyut),Wholesale,Upper Egypt,Asyut,Tier A,False,REP-U02,2024-09-08
+OUT-1381,United Beverage Supply (Tanta),Wholesale,Delta,Tanta,Tier A,False,REP-D03,2022-07-09
+OUT-1382,United Beverage Supply (6th of October),Wholesale,Greater Cairo,6th of October,Tier A,False,REP-C03,2023-11-28
+OUT-1383,Delta Trading (Maadi),Wholesale,Greater Cairo,Maadi,Tier A,False,REP-C05,2024-08-08
+OUT-1384,Al-Fath Wholesale (Dokki),Wholesale,Greater Cairo,Dokki,Tier B,False,REP-C02,2024-06-17
+OUT-1385,Al-Fath Wholesale (6th of October),Wholesale,Greater Cairo,6th of October,Tier A,False,REP-C02,2026-04-19
+OUT-1386,Nile Valley Distributors (Borg El Arab),Wholesale,Alexandria,Borg El Arab,Tier A,False,REP-A02,2022-07-29
+OUT-1387,Al-Mottaheda (Ismailia),Wholesale,Canal,Ismailia,Tier A,False,REP-N02,2024-10-20
+OUT-1388,Nile Valley Distributors (Asyut),Wholesale,Upper Egypt,Asyut,Tier A,False,REP-U02,2022-08-18
+OUT-1389,United Beverage Supply (6th of October),Wholesale,Greater Cairo,6th of October,Tier B,False,REP-C05,2023-07-03
+OUT-1390,United Beverage Supply (Tanta),Wholesale,Delta,Tanta,Tier A,False,REP-D02,2024-05-11
+OUT-1391,United Beverage Supply (Agami),Wholesale,Alexandria,Agami,Tier A,False,REP-A01,2024-03-25
+OUT-1392,Al-Mottaheda (Maadi),Wholesale,Greater Cairo,Maadi,Tier B,False,REP-C03,2024-05-24
+OUT-1393,United Beverage Supply (6th of October),Wholesale,Greater Cairo,6th of October,Tier A,False,REP-C02,2023-01-14
+OUT-1394,Delta Trading (Maadi),Wholesale,Greater Cairo,Maadi,Tier A,False,REP-C03,2022-11-21
+OUT-1395,Al-Mottaheda (New Cairo),Wholesale,Greater Cairo,New Cairo,Tier A,False,REP-C03,2024-09-25
+OUT-1396,Al-Fath Wholesale (Sidi Gaber),Wholesale,Alexandria,Sidi Gaber,Tier B,False,REP-A03,2022-04-26
+OUT-1397,Nile Valley Distributors (Mansoura),Wholesale,Delta,Mansoura,Tier A,False,REP-D03,2026-02-20
+OUT-1398,United Beverage Supply (Borg El Arab),Wholesale,Alexandria,Borg El Arab,Tier A,False,REP-A01,2023-10-12
+OUT-1399,Delta Trading (6th of October),Wholesale,Greater Cairo,6th of October,Tier A,False,REP-C03,2022-07-30
+OUT-1400,Al-Fath Wholesale (Tanta),Wholesale,Delta,Tanta,Tier A,False,REP-D01,2024-05-31

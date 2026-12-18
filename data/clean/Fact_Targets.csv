@@ -1,0 +1,480 @@
+Date,Year,Month_Num,Region,Channel,Target_NSR_EGP
+2025-01-01,2025,1,Alexandria,HoReCa,66400.0
+2025-01-01,2025,1,Alexandria,Modern Trade,207500.0
+2025-01-01,2025,1,Alexandria,Traditional Trade,94100.0
+2025-01-01,2025,1,Alexandria,Wholesale,112800.0
+2025-01-01,2025,1,Canal,HoReCa,3800.0
+2025-01-01,2025,1,Canal,Modern Trade,47600.0
+2025-01-01,2025,1,Canal,Traditional Trade,25500.0
+2025-01-01,2025,1,Canal,Wholesale,87900.0
+2025-01-01,2025,1,Delta,HoReCa,50500.0
+2025-01-01,2025,1,Delta,Modern Trade,228900.0
+2025-01-01,2025,1,Delta,Traditional Trade,123500.0
+2025-01-01,2025,1,Delta,Wholesale,182900.0
+2025-01-01,2025,1,Greater Cairo,HoReCa,136300.0
+2025-01-01,2025,1,Greater Cairo,Modern Trade,313100.0
+2025-01-01,2025,1,Greater Cairo,Traditional Trade,235400.0
+2025-01-01,2025,1,Greater Cairo,Wholesale,232700.0
+2025-01-01,2025,1,Upper Egypt,HoReCa,42100.0
+2025-01-01,2025,1,Upper Egypt,Modern Trade,142600.0
+2025-01-01,2025,1,Upper Egypt,Traditional Trade,59000.0
+2025-01-01,2025,1,Upper Egypt,Wholesale,52900.0
+2025-02-01,2025,2,Alexandria,HoReCa,56500.0
+2025-02-01,2025,2,Alexandria,Modern Trade,280900.0
+2025-02-01,2025,2,Alexandria,Traditional Trade,105800.0
+2025-02-01,2025,2,Alexandria,Wholesale,179200.0
+2025-02-01,2025,2,Canal,HoReCa,4900.0
+2025-02-01,2025,2,Canal,Modern Trade,92800.0
+2025-02-01,2025,2,Canal,Traditional Trade,49100.0
+2025-02-01,2025,2,Canal,Wholesale,90400.0
+2025-02-01,2025,2,Delta,HoReCa,72600.0
+2025-02-01,2025,2,Delta,Modern Trade,361300.0
+2025-02-01,2025,2,Delta,Traditional Trade,91200.0
+2025-02-01,2025,2,Delta,Wholesale,189800.0
+2025-02-01,2025,2,Greater Cairo,HoReCa,217100.0
+2025-02-01,2025,2,Greater Cairo,Modern Trade,448800.0
+2025-02-01,2025,2,Greater Cairo,Traditional Trade,197500.0
+2025-02-01,2025,2,Greater Cairo,Wholesale,331600.0
+2025-02-01,2025,2,Upper Egypt,HoReCa,55300.0
+2025-02-01,2025,2,Upper Egypt,Modern Trade,185700.0
+2025-02-01,2025,2,Upper Egypt,Traditional Trade,47400.0
+2025-02-01,2025,2,Upper Egypt,Wholesale,41800.0
+2025-03-01,2025,3,Alexandria,HoReCa,113500.0
+2025-03-01,2025,3,Alexandria,Modern Trade,376900.0
+2025-03-01,2025,3,Alexandria,Traditional Trade,181400.0
+2025-03-01,2025,3,Alexandria,Wholesale,378700.0
+2025-03-01,2025,3,Canal,HoReCa,6000.0
+2025-03-01,2025,3,Canal,Modern Trade,109400.0
+2025-03-01,2025,3,Canal,Traditional Trade,68300.0
+2025-03-01,2025,3,Canal,Wholesale,33500.0
+2025-03-01,2025,3,Delta,HoReCa,64900.0
+2025-03-01,2025,3,Delta,Modern Trade,355200.0
+2025-03-01,2025,3,Delta,Traditional Trade,227500.0
+2025-03-01,2025,3,Delta,Wholesale,431100.0
+2025-03-01,2025,3,Greater Cairo,HoReCa,290000.0
+2025-03-01,2025,3,Greater Cairo,Modern Trade,750000.0
+2025-03-01,2025,3,Greater Cairo,Traditional Trade,446300.0
+2025-03-01,2025,3,Greater Cairo,Wholesale,790700.0
+2025-03-01,2025,3,Upper Egypt,HoReCa,64700.0
+2025-03-01,2025,3,Upper Egypt,Modern Trade,289500.0
+2025-03-01,2025,3,Upper Egypt,Traditional Trade,89900.0
+2025-03-01,2025,3,Upper Egypt,Wholesale,267600.0
+2025-04-01,2025,4,Alexandria,HoReCa,108100.0
+2025-04-01,2025,4,Alexandria,Modern Trade,309800.0
+2025-04-01,2025,4,Alexandria,Traditional Trade,153000.0
+2025-04-01,2025,4,Alexandria,Wholesale,226300.0
+2025-04-01,2025,4,Canal,HoReCa,18500.0
+2025-04-01,2025,4,Canal,Modern Trade,59100.0
+2025-04-01,2025,4,Canal,Traditional Trade,32800.0
+2025-04-01,2025,4,Canal,Wholesale,72500.0
+2025-04-01,2025,4,Delta,HoReCa,127200.0
+2025-04-01,2025,4,Delta,Modern Trade,395500.0
+2025-04-01,2025,4,Delta,Traditional Trade,200200.0
+2025-04-01,2025,4,Delta,Wholesale,177900.0
+2025-04-01,2025,4,Greater Cairo,HoReCa,177700.0
+2025-04-01,2025,4,Greater Cairo,Modern Trade,607100.0
+2025-04-01,2025,4,Greater Cairo,Traditional Trade,309300.0
+2025-04-01,2025,4,Greater Cairo,Wholesale,431000.0
+2025-04-01,2025,4,Upper Egypt,HoReCa,44400.0
+2025-04-01,2025,4,Upper Egypt,Modern Trade,376400.0
+2025-04-01,2025,4,Upper Egypt,Traditional Trade,68100.0
+2025-04-01,2025,4,Upper Egypt,Wholesale,71200.0
+2025-05-01,2025,5,Alexandria,HoReCa,119300.0
+2025-05-01,2025,5,Alexandria,Modern Trade,339400.0
+2025-05-01,2025,5,Alexandria,Traditional Trade,284900.0
+2025-05-01,2025,5,Alexandria,Wholesale,457100.0
+2025-05-01,2025,5,Canal,HoReCa,22700.0
+2025-05-01,2025,5,Canal,Modern Trade,137200.0
+2025-05-01,2025,5,Canal,Traditional Trade,100800.0
+2025-05-01,2025,5,Canal,Wholesale,177800.0
+2025-05-01,2025,5,Delta,HoReCa,116200.0
+2025-05-01,2025,5,Delta,Modern Trade,450700.0
+2025-05-01,2025,5,Delta,Traditional Trade,238000.0
+2025-05-01,2025,5,Delta,Wholesale,363500.0
+2025-05-01,2025,5,Greater Cairo,HoReCa,334500.0
+2025-05-01,2025,5,Greater Cairo,Modern Trade,699300.0
+2025-05-01,2025,5,Greater Cairo,Traditional Trade,478100.0
+2025-05-01,2025,5,Greater Cairo,Wholesale,661100.0
+2025-05-01,2025,5,Upper Egypt,HoReCa,86200.0
+2025-05-01,2025,5,Upper Egypt,Modern Trade,342700.0
+2025-05-01,2025,5,Upper Egypt,Traditional Trade,164400.0
+2025-05-01,2025,5,Upper Egypt,Wholesale,120600.0
+2025-06-01,2025,6,Alexandria,HoReCa,110100.0
+2025-06-01,2025,6,Alexandria,Modern Trade,504100.0
+2025-06-01,2025,6,Alexandria,Traditional Trade,314400.0
+2025-06-01,2025,6,Alexandria,Wholesale,457800.0
+2025-06-01,2025,6,Canal,HoReCa,17500.0
+2025-06-01,2025,6,Canal,Modern Trade,118000.0
+2025-06-01,2025,6,Canal,Traditional Trade,121400.0
+2025-06-01,2025,6,Canal,Wholesale,171800.0
+2025-06-01,2025,6,Delta,HoReCa,211600.0
+2025-06-01,2025,6,Delta,Modern Trade,635500.0
+2025-06-01,2025,6,Delta,Traditional Trade,366000.0
+2025-06-01,2025,6,Delta,Wholesale,393500.0
+2025-06-01,2025,6,Greater Cairo,HoReCa,443000.0
+2025-06-01,2025,6,Greater Cairo,Modern Trade,990100.0
+2025-06-01,2025,6,Greater Cairo,Traditional Trade,603700.0
+2025-06-01,2025,6,Greater Cairo,Wholesale,958100.0
+2025-06-01,2025,6,Upper Egypt,HoReCa,183500.0
+2025-06-01,2025,6,Upper Egypt,Modern Trade,240900.0
+2025-06-01,2025,6,Upper Egypt,Traditional Trade,156600.0
+2025-06-01,2025,6,Upper Egypt,Wholesale,254600.0
+2025-07-01,2025,7,Alexandria,HoReCa,250400.0
+2025-07-01,2025,7,Alexandria,Modern Trade,695500.0
+2025-07-01,2025,7,Alexandria,Traditional Trade,343400.0
+2025-07-01,2025,7,Alexandria,Wholesale,384200.0
+2025-07-01,2025,7,Canal,HoReCa,28200.0
+2025-07-01,2025,7,Canal,Modern Trade,228100.0
+2025-07-01,2025,7,Canal,Traditional Trade,123800.0
+2025-07-01,2025,7,Canal,Wholesale,150900.0
+2025-07-01,2025,7,Delta,HoReCa,173700.0
+2025-07-01,2025,7,Delta,Modern Trade,755600.0
+2025-07-01,2025,7,Delta,Traditional Trade,396800.0
+2025-07-01,2025,7,Delta,Wholesale,401800.0
+2025-07-01,2025,7,Greater Cairo,HoReCa,499500.0
+2025-07-01,2025,7,Greater Cairo,Modern Trade,1031500.0
+2025-07-01,2025,7,Greater Cairo,Traditional Trade,773400.0
+2025-07-01,2025,7,Greater Cairo,Wholesale,864800.0
+2025-07-01,2025,7,Upper Egypt,HoReCa,255000.0
+2025-07-01,2025,7,Upper Egypt,Modern Trade,339100.0
+2025-07-01,2025,7,Upper Egypt,Traditional Trade,138200.0
+2025-07-01,2025,7,Upper Egypt,Wholesale,141600.0
+2025-08-01,2025,8,Alexandria,HoReCa,243800.0
+2025-08-01,2025,8,Alexandria,Modern Trade,666500.0
+2025-08-01,2025,8,Alexandria,Traditional Trade,331200.0
+2025-08-01,2025,8,Alexandria,Wholesale,300300.0
+2025-08-01,2025,8,Canal,HoReCa,39900.0
+2025-08-01,2025,8,Canal,Modern Trade,135900.0
+2025-08-01,2025,8,Canal,Traditional Trade,170300.0
+2025-08-01,2025,8,Canal,Wholesale,103800.0
+2025-08-01,2025,8,Delta,HoReCa,231900.0
+2025-08-01,2025,8,Delta,Modern Trade,544700.0
+2025-08-01,2025,8,Delta,Traditional Trade,336100.0
+2025-08-01,2025,8,Delta,Wholesale,639800.0
+2025-08-01,2025,8,Greater Cairo,HoReCa,572600.0
+2025-08-01,2025,8,Greater Cairo,Modern Trade,826700.0
+2025-08-01,2025,8,Greater Cairo,Traditional Trade,707500.0
+2025-08-01,2025,8,Greater Cairo,Wholesale,1062100.0
+2025-08-01,2025,8,Upper Egypt,HoReCa,201900.0
+2025-08-01,2025,8,Upper Egypt,Modern Trade,369500.0
+2025-08-01,2025,8,Upper Egypt,Traditional Trade,153200.0
+2025-08-01,2025,8,Upper Egypt,Wholesale,200600.0
+2025-09-01,2025,9,Alexandria,HoReCa,102300.0
+2025-09-01,2025,9,Alexandria,Modern Trade,379700.0
+2025-09-01,2025,9,Alexandria,Traditional Trade,247400.0
+2025-09-01,2025,9,Alexandria,Wholesale,333200.0
+2025-09-01,2025,9,Canal,HoReCa,10200.0
+2025-09-01,2025,9,Canal,Modern Trade,71300.0
+2025-09-01,2025,9,Canal,Traditional Trade,94800.0
+2025-09-01,2025,9,Canal,Wholesale,62900.0
+2025-09-01,2025,9,Delta,HoReCa,186800.0
+2025-09-01,2025,9,Delta,Modern Trade,546800.0
+2025-09-01,2025,9,Delta,Traditional Trade,239700.0
+2025-09-01,2025,9,Delta,Wholesale,538100.0
+2025-09-01,2025,9,Greater Cairo,HoReCa,298300.0
+2025-09-01,2025,9,Greater Cairo,Modern Trade,870300.0
+2025-09-01,2025,9,Greater Cairo,Traditional Trade,392700.0
+2025-09-01,2025,9,Greater Cairo,Wholesale,605700.0
+2025-09-01,2025,9,Upper Egypt,HoReCa,138200.0
+2025-09-01,2025,9,Upper Egypt,Modern Trade,242500.0
+2025-09-01,2025,9,Upper Egypt,Traditional Trade,112100.0
+2025-09-01,2025,9,Upper Egypt,Wholesale,72600.0
+2025-10-01,2025,10,Alexandria,HoReCa,133800.0
+2025-10-01,2025,10,Alexandria,Modern Trade,299100.0
+2025-10-01,2025,10,Alexandria,Traditional Trade,171600.0
+2025-10-01,2025,10,Alexandria,Wholesale,269400.0
+2025-10-01,2025,10,Canal,HoReCa,7700.0
+2025-10-01,2025,10,Canal,Modern Trade,74200.0
+2025-10-01,2025,10,Canal,Traditional Trade,61400.0
+2025-10-01,2025,10,Canal,Wholesale,109000.0
+2025-10-01,2025,10,Delta,HoReCa,124600.0
+2025-10-01,2025,10,Delta,Modern Trade,435400.0
+2025-10-01,2025,10,Delta,Traditional Trade,192300.0
+2025-10-01,2025,10,Delta,Wholesale,274800.0
+2025-10-01,2025,10,Greater Cairo,HoReCa,265700.0
+2025-10-01,2025,10,Greater Cairo,Modern Trade,588900.0
+2025-10-01,2025,10,Greater Cairo,Traditional Trade,359100.0
+2025-10-01,2025,10,Greater Cairo,Wholesale,497700.0
+2025-10-01,2025,10,Upper Egypt,HoReCa,130100.0
+2025-10-01,2025,10,Upper Egypt,Modern Trade,351800.0
+2025-10-01,2025,10,Upper Egypt,Traditional Trade,83000.0
+2025-10-01,2025,10,Upper Egypt,Wholesale,137900.0
+2025-11-01,2025,11,Alexandria,HoReCa,70400.0
+2025-11-01,2025,11,Alexandria,Modern Trade,244400.0
+2025-11-01,2025,11,Alexandria,Traditional Trade,119100.0
+2025-11-01,2025,11,Alexandria,Wholesale,183600.0
+2025-11-01,2025,11,Canal,HoReCa,7400.0
+2025-11-01,2025,11,Canal,Modern Trade,37600.0
+2025-11-01,2025,11,Canal,Traditional Trade,40200.0
+2025-11-01,2025,11,Canal,Wholesale,42600.0
+2025-11-01,2025,11,Delta,HoReCa,66200.0
+2025-11-01,2025,11,Delta,Modern Trade,308600.0
+2025-11-01,2025,11,Delta,Traditional Trade,135900.0
+2025-11-01,2025,11,Delta,Wholesale,232400.0
+2025-11-01,2025,11,Greater Cairo,HoReCa,189900.0
+2025-11-01,2025,11,Greater Cairo,Modern Trade,390900.0
+2025-11-01,2025,11,Greater Cairo,Traditional Trade,313100.0
+2025-11-01,2025,11,Greater Cairo,Wholesale,407100.0
+2025-11-01,2025,11,Upper Egypt,HoReCa,60600.0
+2025-11-01,2025,11,Upper Egypt,Modern Trade,203500.0
+2025-11-01,2025,11,Upper Egypt,Traditional Trade,87700.0
+2025-11-01,2025,11,Upper Egypt,Wholesale,61300.0
+2025-12-01,2025,12,Alexandria,HoReCa,59800.0
+2025-12-01,2025,12,Alexandria,Modern Trade,218300.0
+2025-12-01,2025,12,Alexandria,Traditional Trade,137900.0
+2025-12-01,2025,12,Alexandria,Wholesale,264100.0
+2025-12-01,2025,12,Canal,HoReCa,12400.0
+2025-12-01,2025,12,Canal,Modern Trade,52500.0
+2025-12-01,2025,12,Canal,Traditional Trade,70500.0
+2025-12-01,2025,12,Canal,Wholesale,19100.0
+2025-12-01,2025,12,Delta,HoReCa,77000.0
+2025-12-01,2025,12,Delta,Modern Trade,311100.0
+2025-12-01,2025,12,Delta,Traditional Trade,181700.0
+2025-12-01,2025,12,Delta,Wholesale,373700.0
+2025-12-01,2025,12,Greater Cairo,HoReCa,217400.0
+2025-12-01,2025,12,Greater Cairo,Modern Trade,530100.0
+2025-12-01,2025,12,Greater Cairo,Traditional Trade,231000.0
+2025-12-01,2025,12,Greater Cairo,Wholesale,388800.0
+2025-12-01,2025,12,Upper Egypt,HoReCa,49300.0
+2025-12-01,2025,12,Upper Egypt,Modern Trade,106500.0
+2025-12-01,2025,12,Upper Egypt,Traditional Trade,83700.0
+2026-01-01,2026,1,Alexandria,HoReCa,115500.0
+2026-01-01,2026,1,Alexandria,Modern Trade,189500.0
+2026-01-01,2026,1,Alexandria,Traditional Trade,151000.0
+2026-01-01,2026,1,Alexandria,Wholesale,203500.0
+2026-01-01,2026,1,Canal,HoReCa,4900.0
+2026-01-01,2026,1,Canal,Modern Trade,16800.0
+2026-01-01,2026,1,Canal,Traditional Trade,40400.0
+2026-01-01,2026,1,Canal,Wholesale,138100.0
+2026-01-01,2026,1,Delta,HoReCa,74000.0
+2026-01-01,2026,1,Delta,Modern Trade,333000.0
+2026-01-01,2026,1,Delta,Traditional Trade,179200.0
+2026-01-01,2026,1,Delta,Wholesale,204700.0
+2026-01-01,2026,1,Greater Cairo,HoReCa,216800.0
+2026-01-01,2026,1,Greater Cairo,Modern Trade,368300.0
+2026-01-01,2026,1,Greater Cairo,Traditional Trade,239700.0
+2026-01-01,2026,1,Greater Cairo,Wholesale,407900.0
+2026-01-01,2026,1,Upper Egypt,HoReCa,78800.0
+2026-01-01,2026,1,Upper Egypt,Modern Trade,173000.0
+2026-01-01,2026,1,Upper Egypt,Traditional Trade,51200.0
+2026-01-01,2026,1,Upper Egypt,Wholesale,161600.0
+2026-02-01,2026,2,Alexandria,HoReCa,78000.0
+2026-02-01,2026,2,Alexandria,Modern Trade,339800.0
+2026-02-01,2026,2,Alexandria,Traditional Trade,125700.0
+2026-02-01,2026,2,Alexandria,Wholesale,181700.0
+2026-02-01,2026,2,Canal,HoReCa,15600.0
+2026-02-01,2026,2,Canal,Modern Trade,36700.0
+2026-02-01,2026,2,Canal,Traditional Trade,70600.0
+2026-02-01,2026,2,Canal,Wholesale,88000.0
+2026-02-01,2026,2,Delta,HoReCa,77500.0
+2026-02-01,2026,2,Delta,Modern Trade,479100.0
+2026-02-01,2026,2,Delta,Traditional Trade,169600.0
+2026-02-01,2026,2,Delta,Wholesale,548200.0
+2026-02-01,2026,2,Greater Cairo,HoReCa,244300.0
+2026-02-01,2026,2,Greater Cairo,Modern Trade,776600.0
+2026-02-01,2026,2,Greater Cairo,Traditional Trade,275700.0
+2026-02-01,2026,2,Greater Cairo,Wholesale,577100.0
+2026-02-01,2026,2,Upper Egypt,HoReCa,87800.0
+2026-02-01,2026,2,Upper Egypt,Modern Trade,100800.0
+2026-02-01,2026,2,Upper Egypt,Traditional Trade,75300.0
+2026-02-01,2026,2,Upper Egypt,Wholesale,112000.0
+2026-03-01,2026,3,Alexandria,HoReCa,132500.0
+2026-03-01,2026,3,Alexandria,Modern Trade,393700.0
+2026-03-01,2026,3,Alexandria,Traditional Trade,262900.0
+2026-03-01,2026,3,Alexandria,Wholesale,496400.0
+2026-03-01,2026,3,Canal,HoReCa,15900.0
+2026-03-01,2026,3,Canal,Modern Trade,94800.0
+2026-03-01,2026,3,Canal,Traditional Trade,85100.0
+2026-03-01,2026,3,Canal,Wholesale,68600.0
+2026-03-01,2026,3,Delta,HoReCa,85600.0
+2026-03-01,2026,3,Delta,Modern Trade,545500.0
+2026-03-01,2026,3,Delta,Traditional Trade,211900.0
+2026-03-01,2026,3,Delta,Wholesale,256800.0
+2026-03-01,2026,3,Greater Cairo,HoReCa,323300.0
+2026-03-01,2026,3,Greater Cairo,Modern Trade,613200.0
+2026-03-01,2026,3,Greater Cairo,Traditional Trade,496300.0
+2026-03-01,2026,3,Greater Cairo,Wholesale,878100.0
+2026-03-01,2026,3,Upper Egypt,HoReCa,94200.0
+2026-03-01,2026,3,Upper Egypt,Modern Trade,248900.0
+2026-03-01,2026,3,Upper Egypt,Traditional Trade,124100.0
+2026-03-01,2026,3,Upper Egypt,Wholesale,96900.0
+2026-04-01,2026,4,Alexandria,HoReCa,127500.0
+2026-04-01,2026,4,Alexandria,Modern Trade,529800.0
+2026-04-01,2026,4,Alexandria,Traditional Trade,168000.0
+2026-04-01,2026,4,Alexandria,Wholesale,312200.0
+2026-04-01,2026,4,Canal,HoReCa,24300.0
+2026-04-01,2026,4,Canal,Modern Trade,94600.0
+2026-04-01,2026,4,Canal,Traditional Trade,58300.0
+2026-04-01,2026,4,Canal,Wholesale,58100.0
+2026-04-01,2026,4,Delta,HoReCa,107600.0
+2026-04-01,2026,4,Delta,Modern Trade,469200.0
+2026-04-01,2026,4,Delta,Traditional Trade,285900.0
+2026-04-01,2026,4,Delta,Wholesale,297000.0
+2026-04-01,2026,4,Greater Cairo,HoReCa,291400.0
+2026-04-01,2026,4,Greater Cairo,Modern Trade,720100.0
+2026-04-01,2026,4,Greater Cairo,Traditional Trade,448500.0
+2026-04-01,2026,4,Greater Cairo,Wholesale,931000.0
+2026-04-01,2026,4,Upper Egypt,HoReCa,152400.0
+2026-04-01,2026,4,Upper Egypt,Modern Trade,95100.0
+2026-04-01,2026,4,Upper Egypt,Traditional Trade,116800.0
+2026-04-01,2026,4,Upper Egypt,Wholesale,58300.0
+2026-05-01,2026,5,Alexandria,HoReCa,226000.0
+2026-05-01,2026,5,Alexandria,Modern Trade,561200.0
+2026-05-01,2026,5,Alexandria,Traditional Trade,227700.0
+2026-05-01,2026,5,Alexandria,Wholesale,359700.0
+2026-05-01,2026,5,Canal,HoReCa,28700.0
+2026-05-01,2026,5,Canal,Modern Trade,115200.0
+2026-05-01,2026,5,Canal,Traditional Trade,118700.0
+2026-05-01,2026,5,Canal,Wholesale,127900.0
+2026-05-01,2026,5,Delta,HoReCa,180800.0
+2026-05-01,2026,5,Delta,Modern Trade,722300.0
+2026-05-01,2026,5,Delta,Traditional Trade,369400.0
+2026-05-01,2026,5,Delta,Wholesale,448000.0
+2026-05-01,2026,5,Greater Cairo,HoReCa,390800.0
+2026-05-01,2026,5,Greater Cairo,Modern Trade,945900.0
+2026-05-01,2026,5,Greater Cairo,Traditional Trade,493600.0
+2026-05-01,2026,5,Greater Cairo,Wholesale,1032400.0
+2026-05-01,2026,5,Upper Egypt,HoReCa,108500.0
+2026-05-01,2026,5,Upper Egypt,Modern Trade,404500.0
+2026-05-01,2026,5,Upper Egypt,Traditional Trade,186600.0
+2026-05-01,2026,5,Upper Egypt,Wholesale,224400.0
+2026-06-01,2026,6,Alexandria,HoReCa,183400.0
+2026-06-01,2026,6,Alexandria,Modern Trade,668700.0
+2026-06-01,2026,6,Alexandria,Traditional Trade,334100.0
+2026-06-01,2026,6,Alexandria,Wholesale,269100.0
+2026-06-01,2026,6,Canal,HoReCa,16000.0
+2026-06-01,2026,6,Canal,Modern Trade,210600.0
+2026-06-01,2026,6,Canal,Traditional Trade,193500.0
+2026-06-01,2026,6,Canal,Wholesale,232300.0
+2026-06-01,2026,6,Delta,HoReCa,209400.0
+2026-06-01,2026,6,Delta,Modern Trade,615700.0
+2026-06-01,2026,6,Delta,Traditional Trade,478100.0
+2026-06-01,2026,6,Delta,Wholesale,457200.0
+2026-06-01,2026,6,Greater Cairo,HoReCa,691800.0
+2026-06-01,2026,6,Greater Cairo,Modern Trade,1113400.0
+2026-06-01,2026,6,Greater Cairo,Traditional Trade,796800.0
+2026-06-01,2026,6,Greater Cairo,Wholesale,983700.0
+2026-06-01,2026,6,Upper Egypt,HoReCa,247800.0
+2026-06-01,2026,6,Upper Egypt,Modern Trade,263800.0
+2026-06-01,2026,6,Upper Egypt,Traditional Trade,204100.0
+2026-06-01,2026,6,Upper Egypt,Wholesale,217000.0
+2026-07-01,2026,7,Alexandria,HoReCa,240600.0
+2026-07-01,2026,7,Alexandria,Modern Trade,733400.0
+2026-07-01,2026,7,Alexandria,Traditional Trade,372000.0
+2026-07-01,2026,7,Alexandria,Wholesale,405800.0
+2026-07-01,2026,7,Canal,HoReCa,17400.0
+2026-07-01,2026,7,Canal,Modern Trade,123100.0
+2026-07-01,2026,7,Canal,Traditional Trade,176500.0
+2026-07-01,2026,7,Canal,Wholesale,157600.0
+2026-07-01,2026,7,Delta,HoReCa,183900.0
+2026-07-01,2026,7,Delta,Modern Trade,984400.0
+2026-07-01,2026,7,Delta,Traditional Trade,534700.0
+2026-07-01,2026,7,Delta,Wholesale,564200.0
+2026-07-01,2026,7,Greater Cairo,HoReCa,738400.0
+2026-07-01,2026,7,Greater Cairo,Modern Trade,991200.0
+2026-07-01,2026,7,Greater Cairo,Traditional Trade,957600.0
+2026-07-01,2026,7,Greater Cairo,Wholesale,1075700.0
+2026-07-01,2026,7,Upper Egypt,HoReCa,231100.0
+2026-07-01,2026,7,Upper Egypt,Modern Trade,448800.0
+2026-07-01,2026,7,Upper Egypt,Traditional Trade,309900.0
+2026-07-01,2026,7,Upper Egypt,Wholesale,231500.0
+2026-08-01,2026,8,Alexandria,HoReCa,247700.0
+2026-08-01,2026,8,Alexandria,Modern Trade,554100.0
+2026-08-01,2026,8,Alexandria,Traditional Trade,390500.0
+2026-08-01,2026,8,Alexandria,Wholesale,358800.0
+2026-08-01,2026,8,Canal,HoReCa,32700.0
+2026-08-01,2026,8,Canal,Modern Trade,144100.0
+2026-08-01,2026,8,Canal,Traditional Trade,234800.0
+2026-08-01,2026,8,Canal,Wholesale,86700.0
+2026-08-01,2026,8,Delta,HoReCa,233500.0
+2026-08-01,2026,8,Delta,Modern Trade,806200.0
+2026-08-01,2026,8,Delta,Traditional Trade,401200.0
+2026-08-01,2026,8,Delta,Wholesale,571300.0
+2026-08-01,2026,8,Greater Cairo,HoReCa,670700.0
+2026-08-01,2026,8,Greater Cairo,Modern Trade,1436900.0
+2026-08-01,2026,8,Greater Cairo,Traditional Trade,906400.0
+2026-08-01,2026,8,Greater Cairo,Wholesale,1699400.0
+2026-08-01,2026,8,Upper Egypt,HoReCa,244000.0
+2026-08-01,2026,8,Upper Egypt,Modern Trade,473000.0
+2026-08-01,2026,8,Upper Egypt,Traditional Trade,353800.0
+2026-08-01,2026,8,Upper Egypt,Wholesale,214200.0
+2026-09-01,2026,9,Alexandria,HoReCa,110400.0
+2026-09-01,2026,9,Alexandria,Modern Trade,454200.0
+2026-09-01,2026,9,Alexandria,Traditional Trade,223200.0
+2026-09-01,2026,9,Alexandria,Wholesale,341500.0
+2026-09-01,2026,9,Canal,HoReCa,15500.0
+2026-09-01,2026,9,Canal,Modern Trade,152300.0
+2026-09-01,2026,9,Canal,Traditional Trade,74500.0
+2026-09-01,2026,9,Canal,Wholesale,86100.0
+2026-09-01,2026,9,Delta,HoReCa,166500.0
+2026-09-01,2026,9,Delta,Modern Trade,641800.0
+2026-09-01,2026,9,Delta,Traditional Trade,310700.0
+2026-09-01,2026,9,Delta,Wholesale,341200.0
+2026-09-01,2026,9,Greater Cairo,HoReCa,416900.0
+2026-09-01,2026,9,Greater Cairo,Modern Trade,604400.0
+2026-09-01,2026,9,Greater Cairo,Traditional Trade,495600.0
+2026-09-01,2026,9,Greater Cairo,Wholesale,1205200.0
+2026-09-01,2026,9,Upper Egypt,HoReCa,140200.0
+2026-09-01,2026,9,Upper Egypt,Modern Trade,175700.0
+2026-09-01,2026,9,Upper Egypt,Traditional Trade,159000.0
+2026-09-01,2026,9,Upper Egypt,Wholesale,44000.0
+2026-10-01,2026,10,Alexandria,HoReCa,51300.0
+2026-10-01,2026,10,Alexandria,Modern Trade,412800.0
+2026-10-01,2026,10,Alexandria,Traditional Trade,175500.0
+2026-10-01,2026,10,Alexandria,Wholesale,378600.0
+2026-10-01,2026,10,Canal,HoReCa,10500.0
+2026-10-01,2026,10,Canal,Modern Trade,107500.0
+2026-10-01,2026,10,Canal,Traditional Trade,92200.0
+2026-10-01,2026,10,Canal,Wholesale,83800.0
+2026-10-01,2026,10,Delta,HoReCa,134800.0
+2026-10-01,2026,10,Delta,Modern Trade,460500.0
+2026-10-01,2026,10,Delta,Traditional Trade,239100.0
+2026-10-01,2026,10,Delta,Wholesale,259100.0
+2026-10-01,2026,10,Greater Cairo,HoReCa,336500.0
+2026-10-01,2026,10,Greater Cairo,Modern Trade,655600.0
+2026-10-01,2026,10,Greater Cairo,Traditional Trade,361200.0
+2026-10-01,2026,10,Greater Cairo,Wholesale,857200.0
+2026-10-01,2026,10,Upper Egypt,HoReCa,155500.0
+2026-10-01,2026,10,Upper Egypt,Modern Trade,227000.0
+2026-10-01,2026,10,Upper Egypt,Traditional Trade,108500.0
+2026-10-01,2026,10,Upper Egypt,Wholesale,123800.0
+2026-11-01,2026,11,Alexandria,HoReCa,60700.0
+2026-11-01,2026,11,Alexandria,Modern Trade,227500.0
+2026-11-01,2026,11,Alexandria,Traditional Trade,142600.0
+2026-11-01,2026,11,Alexandria,Wholesale,189500.0
+2026-11-01,2026,11,Canal,HoReCa,5800.0
+2026-11-01,2026,11,Canal,Modern Trade,88700.0
+2026-11-01,2026,11,Canal,Traditional Trade,60500.0
+2026-11-01,2026,11,Canal,Wholesale,47700.0
+2026-11-01,2026,11,Delta,HoReCa,89700.0
+2026-11-01,2026,11,Delta,Modern Trade,308300.0
+2026-11-01,2026,11,Delta,Traditional Trade,162600.0
+2026-11-01,2026,11,Delta,Wholesale,214600.0
+2026-11-01,2026,11,Greater Cairo,HoReCa,265700.0
+2026-11-01,2026,11,Greater Cairo,Modern Trade,291300.0
+2026-11-01,2026,11,Greater Cairo,Traditional Trade,347500.0
+2026-11-01,2026,11,Greater Cairo,Wholesale,624100.0
+2026-11-01,2026,11,Upper Egypt,HoReCa,88200.0
+2026-11-01,2026,11,Upper Egypt,Modern Trade,205000.0
+2026-11-01,2026,11,Upper Egypt,Traditional Trade,107800.0
+2026-11-01,2026,11,Upper Egypt,Wholesale,150800.0
+2026-12-01,2026,12,Alexandria,HoReCa,41300.0
+2026-12-01,2026,12,Alexandria,Modern Trade,191200.0
+2026-12-01,2026,12,Alexandria,Traditional Trade,75800.0
+2026-12-01,2026,12,Alexandria,Wholesale,48800.0
+2026-12-01,2026,12,Canal,HoReCa,3100.0
+2026-12-01,2026,12,Canal,Modern Trade,50800.0
+2026-12-01,2026,12,Canal,Traditional Trade,26800.0
+2026-12-01,2026,12,Canal,Wholesale,36300.0
+2026-12-01,2026,12,Delta,HoReCa,33400.0
+2026-12-01,2026,12,Delta,Modern Trade,224900.0
+2026-12-01,2026,12,Delta,Traditional Trade,87200.0
+2026-12-01,2026,12,Delta,Wholesale,265100.0
+2026-12-01,2026,12,Greater Cairo,HoReCa,103400.0
+2026-12-01,2026,12,Greater Cairo,Modern Trade,181300.0
+2026-12-01,2026,12,Greater Cairo,Traditional Trade,131400.0
+2026-12-01,2026,12,Greater Cairo,Wholesale,273500.0
+2026-12-01,2026,12,Upper Egypt,HoReCa,44900.0
+2026-12-01,2026,12,Upper Egypt,Modern Trade,149200.0
+2026-12-01,2026,12,Upper Egypt,Traditional Trade,25600.0
+2026-12-01,2026,12,Upper Egypt,Wholesale,61700.0

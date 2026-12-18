@@ -1,0 +1,27 @@
+SKU_ID,SKU_Name,Category,Brand,Pack_Type,Pack_Group,Consumption_Occasion,UC_Factor,List_Price_EGP,Unit_COGS_EGP,Is_Active
+SKU-101,SparkCola Original Can 330ml x24,Sparkling,SparkCola,Can 330ml,Single-Serve,IC,1.395,295.0,158.0,True
+SKU-102,SparkCola Original PET 250ml x24,Sparkling,SparkCola,PET 250ml,Single-Serve,IC,1.057,235.0,128.0,True
+SKU-103,SparkCola Original RGB 250ml x24,Sparkling,SparkCola,RGB 250ml,Single-Serve,IC,1.057,195.0,102.0,True
+SKU-104,SparkCola Original PET 1L x12,Sparkling,SparkCola,PET 1L,Multi-Serve,FC,2.113,315.0,198.0,True
+SKU-105,SparkCola Original PET 2L x6,Sparkling,SparkCola,PET 2L,Multi-Serve,FC,2.113,285.0,186.0,True
+SKU-106,SparkCola Zero Can 330ml x24,Sparkling Zero,SparkCola Zero,Can 330ml,Single-Serve,IC,1.395,305.0,154.0,True
+SKU-107,SparkCola Zero PET 330ml x24,Sparkling Zero,SparkCola Zero,PET 330ml,Single-Serve,IC,1.395,280.0,145.0,True
+SKU-108,SparkCola Zero PET 1.5L x6,Sparkling Zero,SparkCola Zero,PET 1.5L,Multi-Serve,FC,1.585,240.0,146.0,True
+SKU-199,SparkCola Classic PET 500ml x12,Sparkling,SparkCola,PET 500ml,Single-Serve,IC,1.057,180.0,105.0,False
+SKU-201,CitrusTwist Can 330ml x24,Sparkling,CitrusTwist,Can 330ml,Single-Serve,IC,1.395,290.0,156.0,True
+SKU-202,CitrusTwist PET 1L x12,Sparkling,CitrusTwist,PET 1L,Multi-Serve,FC,2.113,308.0,195.0,True
+SKU-203,CitrusTwist PET 2L x6,Sparkling,CitrusTwist,PET 2L,Multi-Serve,FC,2.113,278.0,182.0,True
+SKU-204,SunOrange Can 330ml x24,Sparkling,SunOrange,Can 330ml,Single-Serve,IC,1.395,288.0,155.0,True
+SKU-205,SunOrange PET 1.5L x6,Sparkling,SunOrange,PET 1.5L,Multi-Serve,FC,1.585,228.0,144.0,True
+SKU-206,CitrusTwist Zero Can 330ml x24,Sparkling Zero,CitrusTwist Zero,Can 330ml,Single-Serve,IC,1.395,300.0,152.0,True
+SKU-301,PureSpring Still PET 600ml x20,Water,PureSpring,PET 600ml,Single-Serve,IC,2.113,125.0,68.0,True
+SKU-302,PureSpring Still PET 1.5L x12,Water,PureSpring,PET 1.5L,Multi-Serve,FC,3.17,145.0,88.0,True
+SKU-303,PureSpring Sparkling Glass 330ml x24,Water,PureSpring,RGB 330ml,Single-Serve,IC,1.395,340.0,165.0,True
+SKU-401,OasisBite Mango Tetra 250ml x24,Juice,OasisBite,Tetra 250ml,Single-Serve,IC,1.057,265.0,148.0,True
+SKU-402,OasisBite Guava Tetra 1L x12,Juice,OasisBite,Tetra 1L,Multi-Serve,FC,2.113,395.0,245.0,True
+SKU-403,OasisBite Apple Tetra 1L x12,Juice,OasisBite,Tetra 1L,Multi-Serve,FC,2.113,405.0,252.0,True
+SKU-404,OasisBite Orange PET 300ml x12,Juice,OasisBite,PET 300ml,Single-Serve,IC,0.634,195.0,108.0,True
+SKU-501,VoltRush Original Can 250ml x24,Energy,VoltRush,Can 250ml,Single-Serve,IC,1.057,560.0,275.0,True
+SKU-502,VoltRush SugarFree Can 250ml x24,Energy,VoltRush,Can 250ml,Single-Serve,IC,1.057,565.0,272.0,True
+SKU-601,ZenLeaf Peach Iced Tea Can 330ml x24,RTD Tea,ZenLeaf,Can 330ml,Single-Serve,IC,1.395,360.0,185.0,True
+SKU-602,ZenLeaf Lemon Iced Tea PET 500ml x12,RTD Tea,ZenLeaf,PET 500ml,Single-Serve,IC,1.057,255.0,136.0,True
