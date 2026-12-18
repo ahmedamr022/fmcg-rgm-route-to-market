@@ -1,0 +1,15 @@
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Office / Power BI temporary lock files
+~$*.xlsx
+~$*.pbix
+*.tmp
+
+# Local UI design reference pack (kept local only while building PBIX)
+power_bi/design_mockups/
+scripts/build_dashboard_designs.py

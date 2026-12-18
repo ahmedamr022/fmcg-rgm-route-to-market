@@ -1,0 +1,14 @@
+Promo_ID,Promo_Name,Mechanic,Target_Segment,Target_Channel,Start_Date,End_Date,Promo_Discount_Pct,Promo_Spend_EGP
+PRM-2501,Ramadan Family Table 2025,Price Off + Display,Multi-Serve,Modern Trade,2025-02-25,2025-04-02,0.19,980000
+PRM-2502,Ramadan Kiosk Combo 2025,Bundle Deal,Multi-Serve,Traditional Trade,28-Feb-2025,2025-04-02,0.09,320000
+PRM-2503,Summer Cooler Blitz 2025,Cooler Activation,Single-Serve, traditional trade ,2025-05-15,2025-08-20,0.07,540000
+PRM-2504,HoReCa Ice Cold Summer 2025,Volume Rebate,Single-Serve,HoReCa,2025-06-01,2025-09-10,0.06,380000
+PRM-2505,Back to School Juice Pack 2025,TPR Discount,All,Modern Trade,15-Sep-2025,2025-10-20,0.14,340000
+PRM-2506,Q4 Wholesale Stock-Up 2025,Slab Discount,Multi-Serve,Wholesale,2025-11-01,2025-12-15,0.15,510000
+PRM-2601,Ramadan Mega Multi-Serve 2026,Price Off + Endcap,Multi-Serve,MODERN TRADE,2026-02-12,2026-03-22,0.2,1120000
+PRM-2602,Ramadan Neighborhood Push 2026,Bundle Deal,Multi-Serve,Traditional Trade,2026-02-15,2026-03-22,0.09,350000
+PRM-2603,Zero Sugar Trial Wave 2026,Sampling + Co-Display,Zero Sugar,Modern Trade,01-Apr-2026,2026-05-31,0.08,390000
+PRM-2604,Summer IC Impulse 2026,Cooler Activation,Single-Serve,Traditional Trade,2026-05-20,2026-08-31,0.07,620000
+PRM-2605,HoReCa Patio Refresh 2026,Glassware + Rebate,Single-Serve,HoReCa,2026-06-01,2026-09-15,0.06,420000
+PRM-2606,Back to School & Energy 2026,TPR Discount,Single-Serve,Modern Trade,15-Sep-2026,2026-10-25,0.12,360000
+PRM-2607,Q4 Wholesale Volume Push 2026,Slab Discount,Multi-Serve,Wholesale,2026-11-01,2026-12-15,0.16,560000
